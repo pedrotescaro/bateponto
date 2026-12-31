@@ -1,0 +1,19 @@
+project_id = "bateponto"
+
+[auth]
+additional_redirect_urls = ["bateponto://entrar", "http://localhost:8081/entrar", "http://localhost:8087/entrar", "http://localhost:8088/entrar"]
+
+[auth.email]
+enable_confirmations = true
+
+[auth.email.template.confirmation]
+subject = "Confirme seu cadastro no Bate-Ponto"
+content_path = "./supabase/templates/confirmation.html"
+
+[auth.email.template.recovery]
+subject = "Troque sua senha do Bate-Ponto"
+content_path = "./supabase/templates/recovery.html"
+
+[functions.tico]
+# O handler verifica o bearer com auth.getUser antes de gastar a cota.
+verify_jwt = false

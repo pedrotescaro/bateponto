@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bate-Ponto: estude, anote e bata o ponto</title>
+<meta name="description" content="O Poc é um carimbo que monta sua semana de estudos, guarda seus lembretes e carimba cada dia cumprido.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Bate-Ponto">
+<meta property="og:title" content="Estudou? Bate o ponto.">
+<meta property="og:description" content="O Poc é um carimbo que monta sua semana de estudos, guarda seus lembretes e carimba cada dia cumprido.">
+<meta property="og:image" content="https://batepontoapp.vercel.app/previa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="O Poc, um carimbo amarelo, piscando em cima do cartão da semana.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E36887">
+<link rel="icon" href="icone.png">
+<link rel="preload" href="fontes/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fontes/outfit-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>
+// Antes de tudo pintar: a página abre pela cena do cartão. Se o resto não chegar, ela aparece inteira mesmo assim.
+(function (r) {
+  if (!location.hash) r.classList.add('abrindo');
+  setTimeout(function () { window.__abriu || r.classList.remove('abrindo'); }, 7000);
+})(document.documentElement);
+</script>
+<script type="module" src="js/site.js"></script>
+<link rel="modulepreload" href="js/abertura.js">
+<link rel="modulepreload" href="js/app/conteudo.js">
+<link rel="modulepreload" href="js/app/datas.js">
+<link rel="modulepreload" href="js/app/desenho.js">
+<link rel="modulepreload" href="js/app/desenhos.js">
+<link rel="modulepreload" href="js/app/entende.js">
+<link rel="modulepreload" href="js/app/estudo.js">
+<link rel="modulepreload" href="js/app/frases.js">
+<link rel="modulepreload" href="js/app/lembretes.js">
+<link rel="modulepreload" href="js/app/movimento.js">
+<link rel="modulepreload" href="js/app/plano.js">
+<link rel="modulepreload" href="js/app/tokens.js">
+<link rel="modulepreload" href="js/cenas/amanha.js">
+<link rel="modulepreload" href="js/cenas/caiu.js">
+<link rel="modulepreload" href="js/cenas/conversa.js">
+<link rel="modulepreload" href="js/cenas/dia.js">
+<link rel="modulepreload" href="js/cenas/entrada.js">
+<link rel="modulepreload" href="js/cenas/gaveta.js">
+<link rel="modulepreload" href="js/cenas/mural.js">
+<link rel="modulepreload" href="js/cenas/provas.js">
+<link rel="modulepreload" href="js/cenas/saida.js">
+<link rel="modulepreload" href="js/config.js">
+<link rel="modulepreload" href="js/desenha.js">
+<link rel="modulepreload" href="js/hoje.js">
+<link rel="modulepreload" href="js/menu.js">
+<link rel="modulepreload" href="js/motor.js">
+<link rel="modulepreload" href="js/palco.js">
+<link rel="modulepreload" href="js/tico.js"></head>
+<body>
+<a class="pula" href="#conversa">Pular pro chat</a>
+
+<header class="topo">
+  <a class="marca-do-site" href="#entrada" data-vai="entrada">
+    <svg viewBox="0 0 50 46" aria-hidden="true"><path d="M25 0C32 0 36 3 36 6.5C36 9.5 32 10.5 30 13H37Q50 13 50 25V34Q50 46 38 46H12Q0 46 0 34V25Q0 13 13 13H20C18 10.5 14 9.5 14 6.5C14 3 18 0 25 0Z"/></svg>
+    <span>Bate-Ponto</span>
+  </a>
+  <nav class="menu" aria-label="Partes do site">
+    <button class="menu-agora" type="button" aria-expanded="false" aria-controls="menu-lista"><span class="so-leitor">Partes do site. Você está em</span><span class="menu-nome"></span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+    <ol class="menu-lista" id="menu-lista">
+      <li><a href="#entrada" data-vai="entrada" class="so-no-cartao"><span>Entrada</span><time></time></a></li>
+      <li><a href="#conversa" data-vai="conversa"><span>Conversa</span><time></time></a></li>
+      <li><a href="#dia" data-vai="dia"><span>Seu dia</span><time></time></a></li>
+      <li><a href="#provas" data-vai="provas"><span>Provas</span><time></time></a></li>
+      <li><a href="#gaveta" data-vai="gaveta"><span>O app</span><time></time></a></li>
+      <li><a href="#mural" data-vai="mural"><span>Mural</span><time></time></a></li>
+      <li><a href="#caiu" data-vai="caiu"><span>O que caiu</span><time></time></a></li>
+      <li><a href="#amanha" data-vai="amanha"><span>Amanhã</span><time></time></a></li>
+      <li><a href="#saida" data-vai="saida"><span>Saída</span><time></time></a></li>
+    </ol>
+  </nav>
+</header>
+
+<noscript><p class="sem-js">O Poc precisa do JavaScript ligado pra se mexer por aqui.</p></noscript>
+
+<main>
+
+<section id="entrada" class="cena entrada" aria-labelledby="t-entrada">
+  <div class="reparticao" aria-hidden="true">
+    <svg viewBox="0 0 1440 620" preserveAspectRatio="xMidYMax slice">
+      <g opacity=".07"><rect x="40" y="250" width="210" height="400" rx="22"/><rect x="1130" y="214" width="290" height="16" rx="8"/><rect x="1158" y="96" width="32" height="118" rx="7"/><rect x="1196" y="76" width="40" height="138" rx="7"/><path d="M1248 98L1280 90L1308 208L1276 214Z"/><rect x="1130" y="440" width="290" height="16" rx="8"/><rect x="1166" y="352" width="118" height="88" rx="14"/><rect x="1296" y="318" width="42" height="122" rx="7"/><rect x="1346" y="336" width="34" height="104" rx="7"/></g>
+      <g opacity=".08"><rect x="60" y="276" width="170" height="92" rx="14"/><rect x="60" y="382" width="170" height="92" rx="14"/><rect x="60" y="488" width="170" height="92" rx="14"/></g>
+      <g opacity=".1"><rect x="120" y="312" width="50" height="14" rx="7"/><rect x="120" y="418" width="50" height="14" rx="7"/><rect x="120" y="524" width="50" height="14" rx="7"/></g>
+    </svg>
+  </div>
+  <div class="entrada-dentro">
+    <div class="entrada-texto">
+      <h1 id="t-entrada"><span class="linha"><span>Estudou?</span></span> <span class="linha"><span>Bate o</span></span> <span class="linha"><span><mark>ponto.</mark></span></span></h1>
+      <p>O Poc monta sua semana de estudos, guarda seus lembretes e carimba cada dia que você cumpre.</p>
+      <a class="botao amarelo" href="#conversa" data-vai="conversa">Montar minha semana</a>
+    </div>
+    <div class="entrada-cartao">
+      <div class="papel cartao-semana">
+        <i class="furo"></i><i class="furo"></i><svg class="picote" viewBox="0 0 528 11" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11Z"/></svg>
+        <div class="cartao-semana-topo">
+          <h2>Cartão da semana</h2>
+          <p id="conta-da-semana">Abrindo o expediente</p>
+        </div>
+        <div class="dias" id="dias"><div class="dia-do-cartao fechado"><span class="nome">dom</span><span class="vaga"></span></div><div class="dia-do-cartao fechado"><span class="nome">seg</span><span class="vaga"></span></div><div class="dia-do-cartao fechado"><span class="nome">ter</span><span class="vaga"></span></div><div class="dia-do-cartao fechado"><span class="nome">qua</span><span class="vaga"></span></div><div class="dia-do-cartao fechado"><span class="nome">qui</span><span class="vaga"></span></div><div class="dia-do-cartao fechado"><span class="nome">sex</span><span class="vaga"></span></div><div class="dia-do-cartao fechado"><span class="nome">sáb</span><span class="vaga"></span></div></div>
+      </div>
+    </div>
+  </div>
+  <svg class="mesa" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 92Q720 -46 1440 92V150H0Z"/></svg>
+</section>
+
+<section id="conversa" class="cena conversa" aria-labelledby="t-conversa">
+  <div class="preso">
+    <div class="papo">
+      <h2 id="t-conversa" class="papo-titulo"><span>Pede que</span> <span>eu <mark>monto.</mark></span></h2>
+      <div class="papo-fio" id="fio"></div>
+      <div class="papo-pe">
+      <form class="papo-campo" id="campo">
+        <i class="pouso" data-pouso="campo"></i>
+        <label class="so-leitor" for="pedido">Escreva um pedido pro Poc</label>
+        <input id="pedido" name="pedido" type="text" autocomplete="off" enterkeyhint="send" maxlength="120" placeholder="O que a gente monta?">
+        <button class="redondo" type="submit" aria-label="Pedir"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4"/><path d="m5 11 7-7 7 7"/></svg></button>
+      </form>
+      <div class="papo-ideias" id="ideias" role="group" aria-label="Ideias de pedido">
+        <button type="button" data-pede="Monta minha semana pro Enem">Semana pro Enem</button>
+        <button type="button" data-pede="Tenho duas provas: FUVEST e Enem">Duas provas</button>
+        <button type="button" data-pede="Tomar remédio todo dia às 8h">Remédio às 8h</button>
+        <button type="button" data-pede="Estudei 30 min de matemática">Estudei 30 min</button>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dia" class="cena dia" aria-labelledby="t-dia">
+  <div class="preso">
+    <div class="dia-fundos" aria-hidden="true"></div>
+    <div class="dia-dentro">
+      <h2 id="t-dia">Não é <mark>só estudo.</mark></h2>
+      <div class="relogio" aria-hidden="true">
+        <i class="pouso" data-pouso="relogio"></i>
+        <svg viewBox="0 0 400 400"><circle class="r-aro" cx="200" cy="200" r="196"/><circle class="r-face" cx="200" cy="200" r="172"/><path class="r-foco" d=""/><g class="r-riscos"></g><g class="r-numeros"><text x="200" y="68">12</text><text x="348" y="213">3</text><text x="200" y="360">6</text><text x="52" y="213">9</text></g></svg>
+        <svg class="r-hora" viewBox="0 0 400 400"><path d="M200 214V122"/></svg><svg class="r-minuto" viewBox="0 0 400 400"><path d="M200 220V86"/></svg><svg viewBox="0 0 400 400"><circle class="r-pino" cx="200" cy="200" r="13"/></svg>
+      </div>
+      <div class="dia-bilhetes"></div>
+      <div class="dia-horas" role="group" aria-label="Horas do dia"></div>
+    </div>
+  </div>
+</section>
+
+<section id="provas" class="cena provas" aria-labelledby="t-provas">
+  <div class="provas-dentro">
+    <div class="provas-texto">
+      <h2 id="t-provas">Duas provas, <mark>uma semana só.</mark></h2>
+      <p>Diz quanto tempo você tem. O Poc divide olhando a data de cada prova.</p>
+      <div class="provas-datas"><i class="pouso" data-pouso="folhinhas"></i><div class="folhinhas" role="group" aria-label="Provas na semana"></div><p class="provas-fonte"></p></div>
+      <div class="provas-botoes"><fieldset class="minutos" id="por-dia"><legend>Por dia</legend><div></div></fieldset>
+      <fieldset class="minutos" id="quanto-falta"><legend>Falta pra FUVEST</legend><div></div></fieldset></div>
+    </div>
+    <div class="balanca-area">
+      <div class="balanca" aria-hidden="true">
+        <i class="pouso" data-pouso="balanca"></i>
+        <div class="b-travessao"><svg viewBox="0 0 520 60" preserveAspectRatio="none"><path d="M14 34Q260 4 506 34" /></svg></div>
+        <div class="b-prato" data-prato="0"><svg viewBox="0 0 200 110"><path class="b-fio" d="M100 4L22 86M100 4L178 86"/></svg><div class="b-pilha"></div><svg class="b-bandeja" viewBox="0 0 200 40"><path d="M6 4H194Q190 36 150 36H50Q10 36 6 4Z"/></svg></div>
+        <div class="b-prato" data-prato="1"><svg viewBox="0 0 200 110"><path class="b-fio" d="M100 4L22 86M100 4L178 86"/></svg><div class="b-pilha"></div><svg class="b-bandeja" viewBox="0 0 200 40"><path d="M6 4H194Q190 36 150 36H50Q10 36 6 4Z"/></svg></div>
+        <svg class="b-pe" viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet"><path d="M90 10H110L116 262H84Z"/><path d="M30 262H170Q184 262 184 280V300H16V280Q16 262 30 262Z"/></svg>
+      </div>
+      <p class="balanca-conta" role="status"></p>
+      <ol class="semana-duas" aria-label="A semana dividida"></ol>
+    </div>
+  </div>
+</section>
+
+<section id="gaveta" class="cena gaveta" aria-labelledby="t-gaveta">
+  <div class="gaveta-titulo">
+    <h2 id="t-gaveta">Abre a <mark>gaveta.</mark></h2>
+    <p>São telas do app de verdade, com dados de exemplo.</p>
+  </div>
+  <div class="pastas">
+    <i class="pouso" data-pouso="pastas"></i>
+    <article class="pasta" data-cor="amarelo" data-orelha="0">
+      <h3 class="orelha">Hoje</h3>
+      <div class="pasta-dentro">
+        <div class="pasta-texto"><p class="grande">Um número só: quanto falta.</p><p>Você bate a meta, o Poc carimba o cartão. Passou? Você decide o que fazer com o que sobrou.</p></div>
+        <div class="fone"><i class="pouso"></i><div class="fone-tela"><img src="telas/hoje.webp" width="780" height="1688" loading="lazy" alt="Tela Hoje do app, com o Poc em cima do cartão da semana e a meta do dia."></div></div>
+      </div>
+    </article>
+    <article class="pasta" data-cor="blush" data-orelha="1">
+      <h3 class="orelha">Plano</h3>
+      <div class="pasta-dentro">
+        <div class="pasta-texto"><p class="grande">Arrasta um, os outros abrem espaço.</p><p>Mudou o horário? Segura o estudo e leva pra onde couber. As pausas vão junto.</p></div>
+        <div class="fone"><i class="pouso"></i><div class="fone-tela"><img src="telas/plano.webp" width="780" height="1688" loading="lazy" alt="Tela Plano do app, com os estudos da semana marcados por dia."></div></div>
+      </div>
+    </article>
+    <article class="pasta" data-cor="vinho" data-orelha="2">
+      <h3 class="orelha">Provas</h3>
+      <div class="pasta-dentro">
+        <div class="pasta-texto"><p class="grande">Uma pasta pra cada matéria.</p><p>Os tópicos vêm com a fonte do lado, e cada furinho da pasta enche quando você vê um.</p></div>
+        <div class="fone"><i class="pouso"></i><div class="fone-tela"><img src="telas/provas.webp" width="780" height="1688" loading="lazy" alt="Tela Provas do app, com uma pasta colorida pra cada matéria."></div></div>
+      </div>
+    </article>
+    <article class="pasta" data-cor="rosa" data-orelha="3">
+      <h3 class="orelha">Lembretes</h3>
+      <div class="pasta-dentro">
+        <div class="pasta-texto"><p class="grande">Anota do jeito que você fala.</p><p>Ele entende o dia, a hora e o que se repete. O que não tem dia vira bilhete no mural.</p></div>
+        <div class="fone"><i class="pouso"></i><div class="fone-tela"><img src="telas/lembretes.webp" width="780" height="1688" loading="lazy" alt="Tela Lembretes do app, com o bloquinho e a lista de lembretes."></div></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="mural" class="cena mural" aria-labelledby="t-mural">
+  <div class="mural-dentro">
+    <div class="mural-lado">
+      <h2 id="t-mural">Falou, <mark>tá anotado.</mark></h2>
+      <form class="bloco-de-notas" id="bloco">
+        <i class="pouso" data-pouso="bloco"></i>
+        <div class="bloco-folhas" aria-hidden="true"><span></span><span></span></div>
+        <div class="bloco-folha">
+          <span class="bloco-cola" aria-hidden="true"></span>
+          <label class="so-leitor" for="anota">Escreva um lembrete</label>
+          <div class="pauta"><textarea id="anota" rows="2" maxlength="90" autocomplete="off" placeholder="Dentista sexta às 14h"></textarea></div>
+          <p class="bloco-leitura" id="leitura" role="status">Escreve como você fala.</p>
+          <button class="botao tinta" type="submit">Anotar</button>
+        </div>
+      </form>
+      <div class="exemplos" role="group" aria-label="Exemplos de lembrete"></div>
+    </div>
+    <ul class="parede" id="parede" aria-label="Mural"></ul>
+  </div>
+</section>
+
+<section id="caiu" class="cena caiu" aria-labelledby="t-caiu">
+  <div class="caiu-dentro">
+    <h2 id="t-caiu">O que <mark>caiu mais.</mark></h2>
+    <div class="abas" role="tablist" aria-label="Matérias"></div>
+    <div class="barras" id="barras" role="tabpanel" tabindex="0"></div>
+    <div class="caiu-pe" id="caiu-pe"></div>
+  </div>
+</section>
+
+<section id="amanha" class="cena amanha" aria-labelledby="t-amanha" data-hora="noite">
+  <div class="amanhecer" aria-hidden="true"></div>
+  <div class="amanha-dentro">
+    <h2 id="t-amanha">Hoje não deu? <mark>Sem bronca.</mark></h2>
+    <div class="dois-dias">
+      <div class="um-dia" data-dia="hoje"><h3>Hoje</h3><div class="vaga"></div></div>
+      <div class="um-dia" data-dia="amanha"><h3>Amanhã</h3><div class="vaga"></div><div class="estudo fixo"></div></div>
+    </div>
+    <p class="amanha-conta" role="status">Sobraram 30 min de história.</p>
+    <button class="botao amarelo" type="button" id="joga">Jogar pra amanhã</button>
+  </div>
+</section>
+
+<section id="saida" class="cena saida" aria-labelledby="t-saida">
+  <div class="saida-dentro">
+    <div class="saida-texto">
+      <h2 id="t-saida">Fim do <mark>expediente.</mark></h2>
+      <p id="saida-frase">Seu cartão desta visita já tá preenchido. Falta bater o ponto.</p>
+      <button class="botao amarelo segura" type="button" id="segura"><span class="segura-cheio" aria-hidden="true"></span><span class="segura-texto">Segura pra carimbar</span></button>
+      <p class="saida-depois" hidden></p>
+    </div>
+    <div class="saida-cartao">
+      <i class="pouso" data-pouso="saida"></i>
+      <div class="papel visita">
+        <i class="furo"></i><i class="furo"></i><svg class="picote" viewBox="0 0 440 11" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11l11 11 11-11Z"/></svg>
+        <div class="visita-topo"><h3>Sua visita</h3><p id="visita-dia"></p></div>
+        <ol id="visita"></ol>
+        <div class="visita-carimbo" id="visita-carimbo"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <svg class="rodape-mesa" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 121V96Q720 -84 1440 96V121Z"/></svg>
+  <div class="rodape-chao">
+    <div class="rodape-tinta" aria-hidden="true"></div>
+    <div class="rodape-dentro">
+      <div class="rodape-marca">
+        <p class="rodape-nome"><svg viewBox="0 0 50 46" aria-hidden="true"><path d="M25 0C32 0 36 3 36 6.5C36 9.5 32 10.5 30 13H37Q50 13 50 25V34Q50 46 38 46H12Q0 46 0 34V25Q0 13 13 13H20C18 10.5 14 9.5 14 6.5C14 3 18 0 25 0Z"/></svg>Bate-Ponto</p>
+        <p>Poc é o som do carimbo. Pode bater onde quiser.</p>
+        <button class="botao amarelo" type="button" id="carimba-mesa">Carimbar a mesa</button>
+      </div>
+      <nav class="rodape-lista rodape-partes" aria-label="Voltar pra uma parte">
+        <h2>Volta pra</h2>
+        <ul>
+          <li><a href="#entrada" data-vai="entrada">Entrada</a></li>
+          <li><a href="#conversa" data-vai="conversa">Conversa</a></li>
+          <li><a href="#dia" data-vai="dia">Seu dia</a></li>
+          <li><a href="#provas" data-vai="provas">Duas provas</a></li>
+          <li><a href="#gaveta" data-vai="gaveta">O app</a></li>
+          <li><a href="#mural" data-vai="mural">Mural</a></li>
+          <li><a href="#caiu" data-vai="caiu">O que caiu</a></li>
+          <li><a href="#amanha" data-vai="amanha">Amanhã</a></li>
+        </ul>
+      </nav>
+      <div class="rodape-lista">
+        <h2>De onde vem</h2>
+        <ul>
+          <li><a href="https://www.fuvest.br/vestibular-da-usp/" target="_blank" rel="noopener">FUVEST</a></li>
+          <li><a href="https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem" target="_blank" rel="noopener">Enem, no Inep</a></li>
+          <li><a href="https://www.cnnbrasil.com.br/educacao/fuvest-veja-ranking-dos-temas-mais-cobrados-entre-2007-e-2024/" target="_blank" rel="noopener">SAS Educação, na CNN</a></li>
+          <li><a href="https://querobolsa.com.br/revista/quais-assuntos-mais-cairam-no-enem-nos-ultimos-5-anos" target="_blank" rel="noopener">Revista Quero</a></li>
+          <li><a href="https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/" target="_blank" rel="noopener">InfoEscola</a></li>
+        </ul>
+      </div>
+      <div class="rodape-miudo">
+        <p>O que você digita aqui fica só nesta página e some quando ela fecha. Os lembretes e os planos são exemplos.</p>
+        <p>O Bate-Ponto não tem vínculo com a FUVEST, o Inep nem com banca nenhuma. <a href="licencas.txt">Letras e ícones usados</a></p>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

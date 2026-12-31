@@ -1,0 +1,3870 @@
+[
+  {
+    "prova": "cetesb-2026",
+    "fonte": {
+      "titulo": "Edital 01/2026, Anexo III, com a retificação 05/2026",
+      "url": "https://www.concursosfcc.com.br/concursos/cetes126/edital_01_2026_10_27__abertura_de_inscricao_ensino_superior_final.pdf",
+      "tipo": "edital",
+      "conferido_em": "2026-12-28"
+    },
+    "cargos": [
+      {
+        "nome": "Analista de TI, Sistemas",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Linguagens (.NET, PHP, Python e Java)",
+              "Algoritmos e estruturas de dados",
+              "Orientação a objetos",
+              "Bancos de dados",
+              "Metodologias de desenvolvimento",
+              "Testes de software",
+              "DevOps",
+              "Inteligência artificial",
+              "Gestão de TI",
+              "HTML, CSS e JavaScript",
+              "Serviços web e integração",
+              "BI e data warehouse",
+              "UML e padrões de projeto",
+              "Pontos de função",
+              "Segurança no desenvolvimento",
+              "Redes de computadores",
+              "Acessibilidade e usabilidade",
+              "Inglês técnico"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Outro cargo de nível superior",
+        "materias": [
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Advogado",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Direito constitucional",
+              "Administração e empresas estatais",
+              "Improbidade e transparência",
+              "Proteção de dados",
+              "Licitações e contratos",
+              "Direito ambiental",
+              "Recursos hídricos e saneamento",
+              "Direito civil e empresarial",
+              "Processo civil"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista administrativo, Administração",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Teoria da administração",
+              "Projetos",
+              "Administração financeira",
+              "Gestão pública",
+              "Logística e materiais",
+              "Planejamento de demanda",
+              "Gestão de pessoas",
+              "Comunicação e comportamento organizacional",
+              "Direito administrativo"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista administrativo, Contabilidade",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Direito administrativo",
+              "Terceiro setor",
+              "Finanças e orçamento",
+              "Contabilidade geral",
+              "Variações patrimoniais",
+              "Escrituração e plano de contas",
+              "Demonstrações contábeis"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista administrativo, Psicologia",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Psicologia do trabalho",
+              "Gestão de pessoas",
+              "Saúde mental no trabalho",
+              "Avaliação psicológica",
+              "Ética profissional",
+              "Legislação trabalhista e previdenciária",
+              "Saúde e segurança",
+              "Gestão pública"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista ambiental, Biologia",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Licenciamento ambiental",
+              "Avaliação de impacto ambiental",
+              "Legislação ambiental aplicada",
+              "Ecologia e ecossistemas",
+              "Ecotoxicologia",
+              "Biodiversidade e fauna",
+              "Recursos hídricos",
+              "Resíduos e efluentes",
+              "Mudanças climáticas",
+              "Planejamento e dados geográficos"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista ambiental, Engenharia Agronômica",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Licenciamento ambiental",
+              "Avaliação de impacto ambiental",
+              "Legislação ambiental aplicada",
+              "Recursos hídricos e efluentes",
+              "Resíduos sólidos",
+              "Esgoto de pequeno porte (NBR 17076/2024)",
+              "Tratamento de água",
+              "Emissões atmosféricas",
+              "Solo e águas subterrâneas",
+              "Ecologia geral",
+              "Qualidade do solo",
+              "Recuperação de áreas degradadas",
+              "Gestão socioambiental"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista ambiental, Engenharia Ambiental e Sanitária",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Licenciamento ambiental",
+              "Avaliação de impacto ambiental",
+              "Legislação ambiental aplicada",
+              "Recursos hídricos e efluentes",
+              "Resíduos sólidos",
+              "Esgoto de pequeno porte (NBR 17076/2024)",
+              "Tratamento de água",
+              "Emissões atmosféricas",
+              "Solo e águas subterrâneas",
+              "Hidrologia básica",
+              "Processos químicos industriais",
+              "Recuperação de áreas degradadas",
+              "Mudanças climáticas"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista ambiental, Engenharia Civil",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Licenciamento ambiental",
+              "Avaliação de impacto ambiental",
+              "Legislação ambiental aplicada",
+              "Recursos hídricos e efluentes",
+              "Resíduos sólidos",
+              "Esgoto de pequeno porte (NBR 17076/2024)",
+              "Tratamento de água",
+              "Emissões atmosféricas",
+              "Solo e águas subterrâneas",
+              "Hidrologia aplicada",
+              "Recuperação de áreas degradadas",
+              "Informações geográficas",
+              "Gestão socioambiental"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista ambiental, Engenharia Florestal",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Licenciamento ambiental",
+              "Avaliação de impacto ambiental",
+              "Legislação ambiental aplicada",
+              "Recursos hídricos e efluentes",
+              "Resíduos sólidos",
+              "Esgoto de pequeno porte (NBR 17076/2024)",
+              "Tratamento de água",
+              "Emissões atmosféricas",
+              "Solo e águas subterrâneas",
+              "Restauração da biodiversidade",
+              "Ecotoxicologia",
+              "Vegetação",
+              "APP e reserva legal",
+              "Sistemas de informação geográfica"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista ambiental, Engenharia Mecânica",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Licenciamento ambiental",
+              "Avaliação de impacto ambiental",
+              "Legislação ambiental aplicada",
+              "Emissões veiculares",
+              "Ruído e vibrações",
+              "Desenho técnico",
+              "Ensaios e resistência dos materiais",
+              "Processos de fabricação",
+              "Elementos de máquinas",
+              "Fluidos e máquinas de fluxo",
+              "Saneamento"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista ambiental, Engenharia Química",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Licenciamento ambiental",
+              "Avaliação de impacto ambiental",
+              "Legislação ambiental aplicada",
+              "Recursos hídricos e efluentes",
+              "Resíduos sólidos",
+              "Esgoto de pequeno porte (NBR 17076/2024)",
+              "Tratamento de água",
+              "Emissões atmosféricas",
+              "Solo e águas subterrâneas",
+              "Ecologia geral",
+              "Processos químicos industriais",
+              "Recuperação de áreas degradadas",
+              "Gestão socioambiental"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista ambiental, Oceanografia",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Licenciamento ambiental",
+              "Avaliação de impacto ambiental",
+              "Legislação ambiental aplicada",
+              "Ecologia marinha",
+              "Oceanografia física e química",
+              "Oceanografia biológica e geológica",
+              "Gestão costeira",
+              "Aquicultura e pesca",
+              "Monitoramento marinho",
+              "Dragagem"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista ambiental, Geografia",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Licenciamento ambiental",
+              "Avaliação de impacto ambiental",
+              "Legislação ambiental aplicada",
+              "Ecologia geral",
+              "Sensoriamento remoto",
+              "Sistemas de informação geográfica",
+              "Recursos hídricos",
+              "Manejo de solos",
+              "Gestão socioambiental"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista ambiental, Geologia",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Licenciamento ambiental",
+              "Avaliação de impacto ambiental",
+              "Legislação ambiental aplicada",
+              "Recursos hídricos e efluentes",
+              "Resíduos sólidos",
+              "Esgoto de pequeno porte (NBR 17076/2024)",
+              "Tratamento de água",
+              "Emissões atmosféricas",
+              "Solo e águas subterrâneas",
+              "Hidrogeologia",
+              "Geologia de engenharia",
+              "Geologia estrutural e bacias",
+              "Espeleologia",
+              "Sensoriamento remoto"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista ambiental, Química",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Licenciamento ambiental",
+              "Avaliação de impacto ambiental",
+              "Legislação ambiental aplicada",
+              "Ecologia geral",
+              "Química",
+              "Emissões atmosféricas",
+              "Mudanças climáticas",
+              "Prevenção da poluição",
+              "Solo e águas subterrâneas",
+              "Processos industriais"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista de TI, Redes e Telecomunicações",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Redes de computadores",
+              "Sistemas operacionais e servidores",
+              "Active Directory",
+              "Segurança de redes",
+              "Serviços de infraestrutura",
+              "Virtualização e nuvem",
+              "Armazenamento e backup",
+              "Observabilidade",
+              "Automação",
+              "Bancos de dados",
+              "Gestão de serviços",
+              "Inglês técnico"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Engenheiro, Engenharia Civil",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Planejamento e orçamento de obras",
+              "Licitação e fiscalização",
+              "Projetos e execução",
+              "Estruturas e geotecnia",
+              "Concreto e fundações",
+              "Tecnologia dos materiais",
+              "Hidráulica e saneamento",
+              "Topografia e estradas",
+              "Acessibilidade",
+              "AutoCAD, Revit e BIM",
+              "Segurança no trabalho"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 12,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas lógicas",
+              "Raciocínio verbal",
+              "Raciocínio matemático",
+              "Raciocínio sequencial",
+              "Orientação espacial e temporal",
+              "Dedução a partir de hipóteses",
+              "Relações entre pessoas, lugares e objetos"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 6,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 6,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "questoes": 1,
+            "topicos": [
+              "Estrutura do texto dissertativo",
+              "Treino 1 (20 a 30 linhas)",
+              "Treino 2",
+              "Treino 3"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "cetesb-2026",
+    "fonte": {
+      "titulo": "Edital 02/2026, Anexo III",
+      "url": "https://www.concursosfcc.com.br/concursos/cetes126/edital_02_2026_10_27_abertura_de_inscricao_ensino_medio_e_tecnico_final.pdf",
+      "tipo": "edital",
+      "conferido_em": "2026-12-27"
+    },
+    "cargos": [
+      {
+        "nome": "Técnico Administrativo",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Noções de Direito Administrativo",
+              "Gestão estratégica",
+              "Gestão de pessoas",
+              "Comportamento organizacional",
+              "Materiais e logística",
+              "Teoria geral da administração",
+              "Compras e fornecedores",
+              "Fiscalização de contratos (Lei 13.303/2016)",
+              "Ética no serviço público"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 10,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Matemática e Raciocínio Lógico",
+            "questoes": 10,
+            "topicos": [
+              "MMC e MDC",
+              "Porcentagem e juros",
+              "Razão, proporção e regra de três",
+              "Equações de 1º e 2º graus",
+              "Sistemas de equações",
+              "Grandezas e medidas",
+              "Tabelas e gráficos",
+              "Estruturas lógicas e argumentação",
+              "Diagramas e sequências",
+              "Frações e decimais"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 5,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 5,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Técnico Ambiental, Eletrônica",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Circuitos elétricos",
+              "Eletrônica analógica",
+              "Eletrônica digital",
+              "Medidas elétricas e instrumentação",
+              "Eletrônica de potência",
+              "Controle e automação",
+              "Máquinas elétricas",
+              "Arduino e ESP32",
+              "Redes de computadores"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 10,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Matemática e Raciocínio Lógico",
+            "questoes": 10,
+            "topicos": [
+              "MMC e MDC",
+              "Porcentagem e juros",
+              "Razão, proporção e regra de três",
+              "Equações de 1º e 2º graus",
+              "Sistemas de equações",
+              "Grandezas e medidas",
+              "Tabelas e gráficos",
+              "Estruturas lógicas e argumentação",
+              "Diagramas e sequências",
+              "Frações e decimais"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 5,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 5,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Técnico Ambiental, Meio Ambiente",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Licenciamento ambiental",
+              "Ecossistemas e conservação",
+              "Resíduos sólidos",
+              "Agenda 2030 e ODS",
+              "Tanques sépticos",
+              "Emissões atmosféricas",
+              "Risco de acidente tecnológico",
+              "Química básica",
+              "Análises ambientais",
+              "Coleta e preservação de amostras",
+              "Hidrologia básica"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 10,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Matemática e Raciocínio Lógico",
+            "questoes": 10,
+            "topicos": [
+              "MMC e MDC",
+              "Porcentagem e juros",
+              "Razão, proporção e regra de três",
+              "Equações de 1º e 2º graus",
+              "Sistemas de equações",
+              "Grandezas e medidas",
+              "Tabelas e gráficos",
+              "Estruturas lógicas e argumentação",
+              "Diagramas e sequências",
+              "Frações e decimais"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 5,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 5,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Técnico Ambiental, Química",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 30,
+            "topicos": [
+              "Licenciamento ambiental",
+              "Ligações químicas e nomenclatura",
+              "Mol e estequiometria",
+              "Soluções e precipitação",
+              "Ácidos, bases e reações redox",
+              "Equilíbrio químico",
+              "Análise quantitativa",
+              "Vidraria e segurança no laboratório",
+              "Coleta e preservação de amostras"
+            ]
+          },
+          {
+            "nome": "Língua Portuguesa",
+            "questoes": 10,
+            "topicos": [
+              "Interpretação de textos",
+              "Concordância",
+              "Regência e crase",
+              "Pontuação",
+              "Morfossintaxe",
+              "Coordenação e subordinação",
+              "Conectivos e reescrita de frases",
+              "Ortografia e acentuação",
+              "Verbos: flexão, vozes e tempos",
+              "Pronomes",
+              "Discurso direto e indireto",
+              "Figuras de linguagem",
+              "Formação de palavras"
+            ]
+          },
+          {
+            "nome": "Matemática e Raciocínio Lógico",
+            "questoes": 10,
+            "topicos": [
+              "MMC e MDC",
+              "Porcentagem e juros",
+              "Razão, proporção e regra de três",
+              "Equações de 1º e 2º graus",
+              "Sistemas de equações",
+              "Grandezas e medidas",
+              "Tabelas e gráficos",
+              "Estruturas lógicas e argumentação",
+              "Diagramas e sequências",
+              "Frações e decimais"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "questoes": 5,
+            "topicos": [
+              "Windows 11",
+              "Pacote Office 2024",
+              "Navegadores e e-mail",
+              "Segurança da informação",
+              "LGPD",
+              "Noções de inteligência artificial",
+              "Nuvem, Teams e Meet",
+              "Hardware e software"
+            ]
+          },
+          {
+            "nome": "Administração Pública",
+            "questoes": 5,
+            "topicos": [
+              "Estruturas organizacionais",
+              "Gestão pública e privada",
+              "Planejamento estratégico",
+              "Processos e qualidade",
+              "Contratos",
+              "Liderança e processo decisório",
+              "Princípios da Administração Pública",
+              "Teorias das organizações",
+              "Avaliação de desempenho",
+              "Gestão de pessoas",
+              "Gestão de projetos"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "sp-aguas-2026",
+    "fonte": {
+      "titulo": "Edital 01/2026, item 10.9 e Anexo I",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_sp_aguas_versao-final-revisao-comissao-retificacao-1-17.12.26.pdf",
+      "tipo": "edital",
+      "conferido_em": "2026-12-27"
+    },
+    "cargos": [
+      {
+        "nome": "Analista, TI e Ciência de Dados",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 50,
+            "topicos": [
+              "Modelagem e bancos relacionais",
+              "SQL",
+              "ETL e qualidade dos dados",
+              "Python com Pandas",
+              "Estatística descritiva",
+              "Aprendizado de máquina",
+              "BI e painéis",
+              "Governança de dados",
+              "APIs, JSON e XML",
+              "Computação em nuvem",
+              "Segurança da informação",
+              "Governança de TI"
+            ]
+          },
+          {
+            "nome": "Pensamento analítico e ciência de dados",
+            "topicos": [
+              "Diagnóstico e causa raiz",
+              "Decisão com base em dados",
+              "Leitura de gráficos e tabelas",
+              "Raciocínio lógico e argumentos"
+            ]
+          },
+          {
+            "nome": "Recursos hídricos e legislação",
+            "topicos": [
+              "Política Nacional de Recursos Hídricos",
+              "Sistema nacional e sistema estadual",
+              "Outorga, enquadramento e planos",
+              "Cobrança pelo uso da água",
+              "Regulação e fiscalização"
+            ]
+          },
+          {
+            "nome": "Estado, Direito Administrativo e ética",
+            "topicos": [
+              "Princípios da Administração Pública",
+              "Organização administrativa",
+              "Ética e conflito de interesses",
+              "Integridade e controle interno",
+              "Lei de Acesso à Informação"
+            ]
+          },
+          {
+            "nome": "Transformação digital",
+            "topicos": [
+              "Governo digital",
+              "Segurança da informação",
+              "LGPD no setor público"
+            ]
+          },
+          {
+            "nome": "Discursiva",
+            "questoes": 2,
+            "topicos": [
+              "Treino 1 (até 40 linhas)",
+              "Treino 2",
+              "Treino 3",
+              "Treino 4"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista, Administração Pública",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 50,
+            "topicos": [
+              "Gestão estratégica",
+              "BSC e OKRs",
+              "Indicadores de desempenho",
+              "Processos e BPMN",
+              "Gestão de projetos",
+              "Integridade e riscos",
+              "Processo administrativo (Lei 10.177/1998)",
+              "Atos administrativos",
+              "Gestão documental e arquivo",
+              "Redação oficial",
+              "Licitações (Lei 14.133/2021)",
+              "Contratação direta",
+              "Fiscalização de contratos",
+              "Convênios e parcerias",
+              "Gestão por competências",
+              "Avaliação de desempenho",
+              "Clima, liderança e comunicação",
+              "Fiscalização regulatória",
+              "Ouvidoria e prestação de contas"
+            ]
+          },
+          {
+            "nome": "Pensamento analítico e ciência de dados",
+            "topicos": [
+              "Diagnóstico e causa raiz",
+              "Decisão com base em dados",
+              "Leitura de gráficos e tabelas",
+              "Raciocínio lógico e argumentos"
+            ]
+          },
+          {
+            "nome": "Recursos hídricos e legislação",
+            "topicos": [
+              "Política Nacional de Recursos Hídricos",
+              "Sistema nacional e sistema estadual",
+              "Outorga, enquadramento e planos",
+              "Cobrança pelo uso da água",
+              "Regulação e fiscalização"
+            ]
+          },
+          {
+            "nome": "Estado, Direito Administrativo e ética",
+            "topicos": [
+              "Princípios da Administração Pública",
+              "Organização administrativa",
+              "Ética e conflito de interesses",
+              "Integridade e controle interno",
+              "Lei de Acesso à Informação"
+            ]
+          },
+          {
+            "nome": "Transformação digital",
+            "topicos": [
+              "Governo digital",
+              "Segurança da informação",
+              "LGPD no setor público"
+            ]
+          },
+          {
+            "nome": "Discursiva",
+            "questoes": 2,
+            "topicos": [
+              "Treino 1 (até 40 linhas)",
+              "Treino 2",
+              "Treino 3",
+              "Treino 4"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista, Direito",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 50,
+            "topicos": [
+              "Regime das autarquias",
+              "Atos administrativos",
+              "Agentes públicos e PAD",
+              "Responsabilidade civil do Estado",
+              "Improbidade administrativa",
+              "Licitações (Lei 14.133/2021)",
+              "Contratação direta",
+              "Compras sustentáveis",
+              "Contratos e sanções",
+              "Meio ambiente na Constituição",
+              "Licenciamento e EIA/RIMA",
+              "Responsabilidade ambiental",
+              "TAC e A3P",
+              "Negócios jurídicos e prescrição",
+              "Obrigações e contratos civis",
+              "Bens públicos",
+              "Processo administrativo",
+              "Solução de conflitos",
+              "LGPD na gestão"
+            ]
+          },
+          {
+            "nome": "Pensamento analítico e ciência de dados",
+            "topicos": [
+              "Diagnóstico e causa raiz",
+              "Decisão com base em dados",
+              "Leitura de gráficos e tabelas",
+              "Raciocínio lógico e argumentos"
+            ]
+          },
+          {
+            "nome": "Recursos hídricos e legislação",
+            "topicos": [
+              "Política Nacional de Recursos Hídricos",
+              "Sistema nacional e sistema estadual",
+              "Outorga, enquadramento e planos",
+              "Cobrança pelo uso da água",
+              "Regulação e fiscalização"
+            ]
+          },
+          {
+            "nome": "Estado, Direito Administrativo e ética",
+            "topicos": [
+              "Princípios da Administração Pública",
+              "Organização administrativa",
+              "Ética e conflito de interesses",
+              "Integridade e controle interno",
+              "Lei de Acesso à Informação"
+            ]
+          },
+          {
+            "nome": "Transformação digital",
+            "topicos": [
+              "Governo digital",
+              "Segurança da informação",
+              "LGPD no setor público"
+            ]
+          },
+          {
+            "nome": "Discursiva",
+            "questoes": 2,
+            "topicos": [
+              "Treino 1 (até 40 linhas)",
+              "Treino 2",
+              "Treino 3",
+              "Treino 4"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Analista, Econômico-Financeira",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 50,
+            "topicos": [
+              "PPA, LDO e LOA",
+              "Fases da despesa",
+              "Créditos adicionais",
+              "Programação financeira",
+              "Lei de Responsabilidade Fiscal",
+              "Despesa com pessoal",
+              "Patrimônio público",
+              "Balanços do setor público",
+              "Formação de preços",
+              "Pesquisa de mercado",
+              "Propostas inexequíveis",
+              "Juros simples e compostos",
+              "Gestão de custos",
+              "Economia ambiental",
+              "Dinheiro da cobrança pela água",
+              "Orçamento verde"
+            ]
+          },
+          {
+            "nome": "Pensamento analítico e ciência de dados",
+            "topicos": [
+              "Diagnóstico e causa raiz",
+              "Decisão com base em dados",
+              "Leitura de gráficos e tabelas",
+              "Raciocínio lógico e argumentos"
+            ]
+          },
+          {
+            "nome": "Recursos hídricos e legislação",
+            "topicos": [
+              "Política Nacional de Recursos Hídricos",
+              "Sistema nacional e sistema estadual",
+              "Outorga, enquadramento e planos",
+              "Cobrança pelo uso da água",
+              "Regulação e fiscalização"
+            ]
+          },
+          {
+            "nome": "Estado, Direito Administrativo e ética",
+            "topicos": [
+              "Princípios da Administração Pública",
+              "Organização administrativa",
+              "Ética e conflito de interesses",
+              "Integridade e controle interno",
+              "Lei de Acesso à Informação"
+            ]
+          },
+          {
+            "nome": "Transformação digital",
+            "topicos": [
+              "Governo digital",
+              "Segurança da informação",
+              "LGPD no setor público"
+            ]
+          },
+          {
+            "nome": "Discursiva",
+            "questoes": 2,
+            "topicos": [
+              "Treino 1 (até 40 linhas)",
+              "Treino 2",
+              "Treino 3",
+              "Treino 4"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Especialista, Monitoramento Hidrológico",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 50,
+            "topicos": [
+              "Redes de monitoramento",
+              "Hidrometria",
+              "Regionalização e vazões",
+              "Telemetria",
+              "Ciclo hidrológico e bacias",
+              "Modelagem chuva-vazão",
+              "Eventos extremos",
+              "SIG e cartografia",
+              "Análise espacial",
+              "Sensoriamento remoto",
+              "Sala de situação",
+              "Gestão de risco",
+              "Alertas antecipados",
+              "Séries temporais"
+            ]
+          },
+          {
+            "nome": "Pensamento analítico e ciência de dados",
+            "topicos": [
+              "Diagnóstico e causa raiz",
+              "Decisão com base em dados",
+              "Leitura de gráficos e tabelas",
+              "Raciocínio lógico e argumentos"
+            ]
+          },
+          {
+            "nome": "Recursos hídricos e legislação",
+            "topicos": [
+              "Política Nacional de Recursos Hídricos",
+              "Sistema nacional e sistema estadual",
+              "Outorga, enquadramento e planos",
+              "Cobrança pelo uso da água",
+              "Regulação e fiscalização"
+            ]
+          },
+          {
+            "nome": "Estado, Direito Administrativo e ética",
+            "topicos": [
+              "Princípios da Administração Pública",
+              "Organização administrativa",
+              "Ética e conflito de interesses",
+              "Integridade e controle interno",
+              "Lei de Acesso à Informação"
+            ]
+          },
+          {
+            "nome": "Transformação digital",
+            "topicos": [
+              "Governo digital",
+              "Segurança da informação",
+              "LGPD no setor público"
+            ]
+          },
+          {
+            "nome": "Discursiva",
+            "questoes": 2,
+            "topicos": [
+              "Treino 1 (até 40 linhas)",
+              "Treino 2",
+              "Treino 3",
+              "Treino 4"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Especialista, Gestão de Recursos Hídricos",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 50,
+            "topicos": [
+              "Hidrologia e hidrometeorologia",
+              "Hidráulica e infraestrutura hídrica",
+              "Hidrogeologia e segurança de barragens",
+              "Gestão integrada de recursos hídricos",
+              "Meio ambiente e sustentabilidade",
+              "Geoprocessamento e análise espacial"
+            ]
+          },
+          {
+            "nome": "Pensamento analítico e ciência de dados",
+            "topicos": [
+              "Diagnóstico e causa raiz",
+              "Decisão com base em dados",
+              "Leitura de gráficos e tabelas",
+              "Raciocínio lógico e argumentos"
+            ]
+          },
+          {
+            "nome": "Recursos hídricos e legislação",
+            "topicos": [
+              "Política Nacional de Recursos Hídricos",
+              "Sistema nacional e sistema estadual",
+              "Outorga, enquadramento e planos",
+              "Cobrança pelo uso da água",
+              "Regulação e fiscalização"
+            ]
+          },
+          {
+            "nome": "Estado, Direito Administrativo e ética",
+            "topicos": [
+              "Princípios da Administração Pública",
+              "Organização administrativa",
+              "Ética e conflito de interesses",
+              "Integridade e controle interno",
+              "Lei de Acesso à Informação"
+            ]
+          },
+          {
+            "nome": "Transformação digital",
+            "topicos": [
+              "Governo digital",
+              "Segurança da informação",
+              "LGPD no setor público"
+            ]
+          },
+          {
+            "nome": "Discursiva",
+            "questoes": 2,
+            "topicos": [
+              "Treino 1 (até 40 linhas)",
+              "Treino 2",
+              "Treino 3",
+              "Treino 4"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Especialista, Gestão Ambiental",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 50,
+            "topicos": [
+              "Política e governança ambiental em São Paulo",
+              "Ecossistemas aquáticos e gestão de bacias",
+              "Geoprocessamento e sensoriamento remoto",
+              "Qualidade ambiental, poluição e infrações",
+              "Hidrologia e mudanças climáticas"
+            ]
+          },
+          {
+            "nome": "Pensamento analítico e ciência de dados",
+            "topicos": [
+              "Diagnóstico e causa raiz",
+              "Decisão com base em dados",
+              "Leitura de gráficos e tabelas",
+              "Raciocínio lógico e argumentos"
+            ]
+          },
+          {
+            "nome": "Recursos hídricos e legislação",
+            "topicos": [
+              "Política Nacional de Recursos Hídricos",
+              "Sistema nacional e sistema estadual",
+              "Outorga, enquadramento e planos",
+              "Cobrança pelo uso da água",
+              "Regulação e fiscalização"
+            ]
+          },
+          {
+            "nome": "Estado, Direito Administrativo e ética",
+            "topicos": [
+              "Princípios da Administração Pública",
+              "Organização administrativa",
+              "Ética e conflito de interesses",
+              "Integridade e controle interno",
+              "Lei de Acesso à Informação"
+            ]
+          },
+          {
+            "nome": "Transformação digital",
+            "topicos": [
+              "Governo digital",
+              "Segurança da informação",
+              "LGPD no setor público"
+            ]
+          },
+          {
+            "nome": "Discursiva",
+            "questoes": 2,
+            "topicos": [
+              "Treino 1 (até 40 linhas)",
+              "Treino 2",
+              "Treino 3",
+              "Treino 4"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Especialista, Direito e Regulação",
+        "materias": [
+          {
+            "nome": "Específicos",
+            "questoes": 50,
+            "topicos": [
+              "Economia da regulação",
+              "Teoria e instrumentos da regulação",
+              "Direito administrativo e econômico da regulação",
+              "Regulação de recursos hídricos",
+              "Legislação e normas"
+            ]
+          },
+          {
+            "nome": "Pensamento analítico e ciência de dados",
+            "topicos": [
+              "Diagnóstico e causa raiz",
+              "Decisão com base em dados",
+              "Leitura de gráficos e tabelas",
+              "Raciocínio lógico e argumentos"
+            ]
+          },
+          {
+            "nome": "Recursos hídricos e legislação",
+            "topicos": [
+              "Política Nacional de Recursos Hídricos",
+              "Sistema nacional e sistema estadual",
+              "Outorga, enquadramento e planos",
+              "Cobrança pelo uso da água",
+              "Regulação e fiscalização"
+            ]
+          },
+          {
+            "nome": "Estado, Direito Administrativo e ética",
+            "topicos": [
+              "Princípios da Administração Pública",
+              "Organização administrativa",
+              "Ética e conflito de interesses",
+              "Integridade e controle interno",
+              "Lei de Acesso à Informação"
+            ]
+          },
+          {
+            "nome": "Transformação digital",
+            "topicos": [
+              "Governo digital",
+              "Segurança da informação",
+              "LGPD no setor público"
+            ]
+          },
+          {
+            "nome": "Discursiva",
+            "questoes": 2,
+            "topicos": [
+              "Treino 1 (até 40 linhas)",
+              "Treino 2",
+              "Treino 3",
+              "Treino 4"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "enem",
+    "fonte": {
+      "titulo": "Análise da Revista Quero, provas de 2021 a 2025",
+      "url": "https://querobolsa.com.br/revista/quais-assuntos-mais-cairam-no-enem-nos-ultimos-5-anos",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-27"
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "materias": [
+          {
+            "nome": "Matemática",
+            "topicos": [
+              "Razão, proporção e regra de três",
+              "Porcentagem e matemática financeira",
+              "Estatística, gráficos e tabelas",
+              "Geometria plana",
+              "Geometria espacial",
+              "Funções",
+              "Probabilidade e combinatória"
+            ]
+          },
+          {
+            "nome": "Linguagens",
+            "topicos": [
+              "Interpretação de textos",
+              "Gêneros textuais",
+              "Variação linguística",
+              "Literatura",
+              "Recursos expressivos",
+              "Funções da linguagem",
+              "Linguagem verbal e não verbal"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "topicos": [
+              "Estrutura e repertório",
+              "Proposta de intervenção",
+              "Treino 1",
+              "Treino 2"
+            ]
+          },
+          {
+            "nome": "Biologia",
+            "topicos": [
+              "Ecologia",
+              "Fisiologia humana",
+              "Genética e biotecnologia",
+              "Citologia",
+              "Evolução",
+              "Microbiologia e doenças",
+              "Botânica"
+            ]
+          },
+          {
+            "nome": "Química",
+            "topicos": [
+              "Química orgânica",
+              "Estequiometria",
+              "Soluções e diluição",
+              "Eletroquímica",
+              "Equilíbrio químico",
+              "Separação de misturas",
+              "Termoquímica"
+            ]
+          },
+          {
+            "nome": "Física",
+            "topicos": [
+              "Eletricidade e circuitos",
+              "Mecânica",
+              "Termologia",
+              "Ondas e acústica",
+              "Óptica",
+              "Hidrostática",
+              "Potência e consumo de energia"
+            ]
+          },
+          {
+            "nome": "História",
+            "topicos": [
+              "Brasil República",
+              "Brasil Colônia e escravidão",
+              "História afro-brasileira e indígena",
+              "Ditadura e redemocratização",
+              "Era Vargas",
+              "Movimentos sociais e cidadania",
+              "História Moderna e Contemporânea"
+            ]
+          },
+          {
+            "nome": "Geografia",
+            "topicos": [
+              "Questões socioambientais",
+              "Urbanização",
+              "Globalização",
+              "População e migração",
+              "Agricultura",
+              "Clima",
+              "Geopolítica"
+            ]
+          },
+          {
+            "nome": "Filosofia e Sociologia",
+            "topicos": [
+              "Ética e moral",
+              "Filosofia política",
+              "Teoria do conhecimento",
+              "Trabalho e produção",
+              "Cultura e identidade",
+              "Desigualdade social",
+              "Filosofia antiga",
+              "Filosofia moderna",
+              "Cidadania, liberdade e justiça",
+              "Indivíduo e sociedade",
+              "Movimentos sociais",
+              "Poder, Estado e política",
+              "Meios de comunicação e sociedade",
+              "Gênero, raça e grupos sociais"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "fuvest",
+    "fonte": {
+      "titulo": "Programa do Vestibular FUVEST 2027",
+      "url": "https://www.fuvest.br/wp-content/uploads/fuvest2027-programa-vestibular.pdf",
+      "tipo": "banca",
+      "conferido_em": "2026-12-29"
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "materias": [
+          {
+            "nome": "Português",
+            "topicos": [
+              "Interpretação de textos",
+              "Gêneros textuais",
+              "Efeitos de sentido e vocabulário",
+              "Livros da lista obrigatória",
+              "Figuras de linguagem",
+              "Coesão e coerência",
+              "Sintaxe",
+              "Funções da linguagem",
+              "Variação linguística"
+            ]
+          },
+          {
+            "nome": "Matemática",
+            "topicos": [
+              "Geometria plana",
+              "Funções do 1º e do 2º grau",
+              "Porcentagem e juros",
+              "Trigonometria",
+              "Funções exponenciais e logarítmicas",
+              "Geometria espacial",
+              "Geometria analítica",
+              "Sequências e progressões",
+              "Polinômios e fatoração",
+              "Sistemas lineares"
+            ]
+          },
+          {
+            "nome": "Física",
+            "topicos": [
+              "Trabalho e energia",
+              "Leis de Newton",
+              "Eletrodinâmica e circuitos",
+              "Óptica",
+              "Termologia e calor",
+              "Ondas e som",
+              "Cinemática",
+              "Hidrostática",
+              "Gravitação",
+              "Física moderna e radioatividade"
+            ]
+          },
+          {
+            "nome": "Química",
+            "topicos": [
+              "Modelos atômicos",
+              "Ligações químicas",
+              "Química orgânica",
+              "Soluções e concentração",
+              "Equilíbrio químico",
+              "Ácidos, bases e pH",
+              "Eletroquímica",
+              "Termoquímica",
+              "Tabela periódica",
+              "Tratamento de água e poluição"
+            ]
+          },
+          {
+            "nome": "Biologia",
+            "topicos": [
+              "DNA e síntese de proteínas",
+              "Ecologia e cadeias alimentares",
+              "Herança genética",
+              "Evolução",
+              "Células e organelas",
+              "Fisiologia humana",
+              "Fotossíntese e respiração",
+              "Microrganismos e doenças",
+              "Plantas",
+              "Vacinas e saúde pública"
+            ]
+          },
+          {
+            "nome": "História",
+            "topicos": [
+              "Escravidão e diáspora africana",
+              "Povos indígenas e resistência",
+              "Democracia e cidadania",
+              "Imperialismo e neocolonialismo",
+              "Ditaduras e totalitarismo",
+              "Iluminismo e liberalismo",
+              "Antiguidade e Idade Média",
+              "Primeira Guerra e Revolução Russa",
+              "Trabalho e capitalismo"
+            ]
+          },
+          {
+            "nome": "Geografia",
+            "topicos": [
+              "Cartografia e mapas",
+              "Impactos socioambientais",
+              "Geopolítica",
+              "Espaço urbano e segregação",
+              "Migrações",
+              "Mudanças climáticas",
+              "Agronegócio e questão da terra",
+              "População brasileira",
+              "Divisão internacional do trabalho"
+            ]
+          },
+          {
+            "nome": "Inglês",
+            "topicos": [
+              "Interpretação de textos em inglês",
+              "Vocabulário e falsos cognatos",
+              "Expressões e phrasal verbs",
+              "Quadrinhos, tirinhas e anúncios",
+              "Verbos modais",
+              "Comparativos e superlativos"
+            ]
+          },
+          {
+            "nome": "Filosofia e Sociologia",
+            "topicos": [
+              "Ética e filosofia política",
+              "Teoria do conhecimento",
+              "Estética",
+              "Cultura de massa e indústria cultural",
+              "Movimentos sociais",
+              "Racismo e etnocentrismo",
+              "Urbanização e desigualdade",
+              "Argumentação e falácias"
+            ]
+          },
+          {
+            "nome": "Arte e Educação Física",
+            "topicos": [
+              "Linguagens da arte",
+              "Patrimônio cultural",
+              "Processo de criação",
+              "Práticas corporais e cultura",
+              "Corpo, mídia e redes sociais"
+            ]
+          },
+          {
+            "nome": "Redação",
+            "topicos": [
+              "Estrutura e argumentação",
+              "Gêneros além da dissertação",
+              "Treino 1",
+              "Treino 2"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "banestes-2027",
+    "fonte": {
+      "titulo": "Edital 01/2027, conhecimentos gerais pra todos os cargos",
+      "url": "https://www.concursosfcc.com.br/concursos/banes226/index.html",
+      "tipo": "edital",
+      "conferido_em": "2026-12-29"
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "materias": [
+          {
+            "nome": "Língua Portuguesa",
+            "topicos": [
+              "Ortografia e acentuação",
+              "Crase",
+              "Compreensão e interpretação de textos",
+              "Texto e contexto histórico",
+              "Denotação e conotação",
+              "Discurso direto, indireto e indireto livre",
+              "Intertextualidade",
+              "Figuras de linguagem",
+              "Morfossintaxe",
+              "Estrutura e formação de palavras",
+              "Sinonímia e antonímia",
+              "Pontuação",
+              "Pronomes",
+              "Concordância nominal e verbal",
+              "Flexão nominal e verbal",
+              "Vozes do verbo",
+              "Correlação de tempos e modos verbais",
+              "Regência nominal e verbal",
+              "Coordenação e subordinação",
+              "Conectivos",
+              "Reescrita e equivalência de frases"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico e Estatística",
+            "topicos": [
+              "Estrutura lógica de relações",
+              "Raciocínio verbal, matemático e sequencial",
+              "Hipóteses e conclusões",
+              "Números inteiros e racionais",
+              "Frações",
+              "Razões, proporções e regra de três",
+              "Porcentagem, acréscimos e descontos",
+              "Medidas de tendência central",
+              "Medidas de dispersão",
+              "Gráficos e tabelas",
+              "Contagem, permutações e combinações",
+              "Juros simples e compostos",
+              "Taxas nominal, efetiva e real",
+              "Equivalência de capitais",
+              "Séries de pagamentos",
+              "Descontos",
+              "Amortização: Price, SAC e misto",
+              "Valor Presente Líquido e Taxa Interna de Retorno"
+            ]
+          },
+          {
+            "nome": "Atualidades do Mercado Financeiro",
+            "topicos": [
+              "Sistema Financeiro Nacional",
+              "Política monetária, Copom e Selic",
+              "Inflação e taxas de juros",
+              "Mercado financeiro e de capitais",
+              "Open Finance, Pix e moedas digitais",
+              "Fintechs e bancos digitais",
+              "Educação e inclusão financeira",
+              "Finanças sustentáveis e ESG",
+              "Cenários econômico e geopolítico"
+            ]
+          },
+          {
+            "nome": "Ética, Compliance e ESG",
+            "topicos": [
+              "Ética e moral nas organizações",
+              "Ética no serviço público e nos bancos",
+              "Integridade e conflitos de interesse",
+              "Governança corporativa",
+              "Compliance, controles internos e riscos"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "dpe-am-2026",
+    "fonte": {
+      "titulo": "Edital 01/2026, conhecimentos gerais pra todos os cargos",
+      "url": "https://www.concursosfcc.com.br/concursos/dpeam124/index.html",
+      "tipo": "edital",
+      "conferido_em": "2026-12-29"
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "materias": [
+          {
+            "nome": "Língua Portuguesa",
+            "topicos": [
+              "Ortografia e acentuação",
+              "Crase",
+              "Compreensão e interpretação de textos",
+              "Texto e contexto histórico",
+              "Denotação e conotação",
+              "Discurso direto, indireto e indireto livre",
+              "Intertextualidade",
+              "Figuras de linguagem",
+              "Morfossintaxe",
+              "Estrutura e formação de palavras",
+              "Sinonímia e antonímia",
+              "Pontuação",
+              "Pronomes",
+              "Concordância nominal e verbal",
+              "Flexão nominal e verbal",
+              "Vozes do verbo",
+              "Correlação de tempos e modos verbais",
+              "Regência nominal e verbal",
+              "Coordenação e subordinação",
+              "Conectivos",
+              "Reescrita e equivalência de frases"
+            ]
+          },
+          {
+            "nome": "Legislação da Defensoria",
+            "topicos": [
+              "Constituição Federal: arts. 5º, 37 e 134",
+              "Lei Complementar 80/1994",
+              "Emenda Constitucional 45/2004",
+              "Emenda Constitucional 80/2014",
+              "Constituição do Amazonas",
+              "Lei Complementar 01/1990",
+              "Lei 1.762/1986",
+              "Lei 4.077/2014"
+            ]
+          },
+          {
+            "nome": "Conhecimentos Jurídicos e Institucionais",
+            "topicos": [
+              "Fundamentos constitucionais",
+              "Organização da Defensoria no estado",
+              "Atuação institucional",
+              "Princípios institucionais e atuação extrajudicial",
+              "Ética institucional",
+              "Igualdade formal e material",
+              "Discriminação positiva e ações afirmativas",
+              "Equidade de raça e gênero",
+              "População LGBTQIAPN+",
+              "Pessoas com deficiência"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "dpe-pb-2026",
+    "fonte": {
+      "titulo": "Edital 01/2026, conhecimentos gerais pra todos os cargos",
+      "url": "https://www.concursosfcc.com.br/concursos/dpepb126/index.html",
+      "tipo": "edital",
+      "conferido_em": "2026-12-29"
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "materias": [
+          {
+            "nome": "Língua Portuguesa",
+            "topicos": [
+              "Ortografia e acentuação",
+              "Crase",
+              "Compreensão e interpretação de textos",
+              "Texto e contexto histórico",
+              "Denotação e conotação",
+              "Discurso direto, indireto e indireto livre",
+              "Intertextualidade",
+              "Figuras de linguagem",
+              "Morfossintaxe",
+              "Estrutura e formação de palavras",
+              "Sinonímia e antonímia",
+              "Pontuação",
+              "Pronomes",
+              "Concordância nominal e verbal",
+              "Flexão nominal e verbal",
+              "Vozes do verbo",
+              "Correlação de tempos e modos verbais",
+              "Regência nominal e verbal",
+              "Coordenação e subordinação",
+              "Conectivos",
+              "Reescrita e equivalência de frases"
+            ]
+          },
+          {
+            "nome": "Legislação da Defensoria",
+            "topicos": [
+              "Constituição Federal: arts. 5º, 37 e 134",
+              "Lei Complementar 80/1994",
+              "Emenda Constitucional 45/2004",
+              "Emenda Constitucional 80/2014",
+              "Constituição da Paraíba: Defensoria Pública",
+              "Lei Complementar 205/2024",
+              "Lei Complementar 58/2003"
+            ]
+          },
+          {
+            "nome": "Conhecimentos Jurídicos e Institucionais",
+            "topicos": [
+              "Fundamentos constitucionais",
+              "Organização da Defensoria no estado",
+              "Atuação institucional",
+              "Princípios institucionais e atuação extrajudicial",
+              "Ética institucional"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "pge-ba-2026",
+    "fonte": {
+      "titulo": "Edital SAEB 06/2026, conhecimentos gerais pra todos os cargos",
+      "url": "https://www.concursosfcc.com.br/concursos/govba326/index.html",
+      "tipo": "edital",
+      "conferido_em": "2026-12-29"
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "materias": [
+          {
+            "nome": "Língua Portuguesa",
+            "topicos": [
+              "Ortografia oficial",
+              "Acentuação gráfica",
+              "Pontuação",
+              "Crase",
+              "Classes de palavras",
+              "Flexão nominal e verbal",
+              "Pronomes: emprego, tratamento e colocação",
+              "Coesão e coerência",
+              "Tempos e modos verbais",
+              "Vozes do verbo",
+              "Concordância nominal e verbal",
+              "Regência nominal e verbal",
+              "Oração e período",
+              "Coordenação e subordinação",
+              "Reescrita de frases e parágrafos",
+              "Compreensão e interpretação de textos",
+              "Tipos e gêneros textuais",
+              "Significação de palavras no contexto",
+              "Discurso direto, indireto e indireto livre",
+              "Redação oficial"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico-Matemático",
+            "topicos": [
+              "Estrutura lógica de relações",
+              "Raciocínio verbal, matemático e sequencial",
+              "Orientação espacial e temporal",
+              "Formação de conceitos",
+              "Hipóteses e conclusões",
+              "Lógica proposicional e tabelas-verdade",
+              "Teoria dos conjuntos",
+              "Números inteiros e racionais",
+              "Múltiplos e divisores",
+              "Frações",
+              "Razões, proporções e regra de três",
+              "Porcentagem, acréscimos e descontos",
+              "Média, moda e mediana",
+              "Gráficos e tabelas"
+            ]
+          },
+          {
+            "nome": "Relações Étnico-Raciais e de Gênero",
+            "topicos": [
+              "Relações étnico-raciais no Brasil e na Bahia",
+              "História da população negra",
+              "Igualdade formal e material",
+              "Discriminação direta e indireta",
+              "Racismo estrutural e institucional",
+              "Ações afirmativas",
+              "Constituição da Bahia: Do Negro",
+              "Estatuto da Igualdade Racial",
+              "Lei estadual 13.182/2014",
+              "Reserva de vagas: Decreto 15.353/2014",
+              "Crimes de preconceito: Lei 7.716/1989",
+              "Lei Maria da Penha",
+              "Igualdade salarial: Lei 14.611/2023",
+              "Assédio sexual na Administração: Lei 14.540/2023",
+              "Nome social"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "sorocaba-2026",
+    "fonte": {
+      "titulo": "Edital 01/2026, conhecimentos gerais pra todos os cargos",
+      "url": "https://www.concursosfcc.com.br/concursos/pmsor126/index.html",
+      "tipo": "edital",
+      "conferido_em": "2026-12-29"
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "materias": [
+          {
+            "nome": "Língua Portuguesa",
+            "topicos": [
+              "Ortografia oficial",
+              "Acentuação gráfica",
+              "Pontuação",
+              "Crase",
+              "Classes de palavras",
+              "Flexão nominal e verbal",
+              "Pronomes: emprego, tratamento e colocação",
+              "Coesão e coerência",
+              "Tempos e modos verbais",
+              "Vozes do verbo",
+              "Concordância nominal e verbal",
+              "Regência nominal e verbal",
+              "Oração e período",
+              "Coordenação e subordinação",
+              "Reescrita de frases e parágrafos",
+              "Compreensão e interpretação de textos",
+              "Tipos e gêneros textuais",
+              "Significação de palavras no contexto",
+              "Discurso direto, indireto e indireto livre",
+              "Redação oficial"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico-Matemático",
+            "topicos": [
+              "Estrutura lógica de relações",
+              "Raciocínio verbal, matemático e sequencial",
+              "Orientação espacial e temporal",
+              "Formação de conceitos",
+              "Hipóteses e conclusões",
+              "Lógica proposicional e tabelas-verdade",
+              "Teoria dos conjuntos",
+              "Números inteiros e racionais",
+              "Múltiplos e divisores",
+              "Frações",
+              "Razões, proporções e regra de três",
+              "Porcentagem, acréscimos e descontos",
+              "Média, moda e mediana",
+              "Gráficos e tabelas"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "ses-df-2026",
+    "fonte": {
+      "titulo": "Edital 1, item 17.2.2, conhecimentos gerais pra todos os cargos",
+      "url": "https://www.cebraspe.org.br/concursos/SES_DF_26_ESPECIALISTA",
+      "tipo": "edital",
+      "conferido_em": "2026-12-29"
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "materias": [
+          {
+            "nome": "Língua Portuguesa",
+            "topicos": [
+              "Compreensão e interpretação de textos",
+              "Tipos e gêneros textuais",
+              "Ortografia oficial",
+              "Coesão textual: referência, substituição e conectores",
+              "Tempos e modos verbais",
+              "Classes de palavras",
+              "Coordenação",
+              "Subordinação",
+              "Pontuação",
+              "Concordância verbal e nominal",
+              "Regência verbal e nominal",
+              "Crase",
+              "Colocação dos pronomes átonos",
+              "Significação das palavras",
+              "Reorganização de orações e períodos",
+              "Reescrita em outros gêneros e níveis de formalidade"
+            ]
+          },
+          {
+            "nome": "Lei Orgânica do DF",
+            "topicos": [
+              "Fundamentos da organização dos poderes",
+              "Organização do Distrito Federal",
+              "Organização dos poderes",
+              "Tributação e orçamento",
+              "Ordem econômica"
+            ]
+          },
+          {
+            "nome": "Distrito Federal e Política para Mulheres",
+            "topicos": [
+              "Realidade do DF e da RIDE",
+              "II Plano Distrital de Políticas para as Mulheres",
+              "Plano Distrital de Combate à Violência",
+              "Rede de enfrentamento à violência",
+              "Lei Maria da Penha"
+            ]
+          },
+          {
+            "nome": "Primeiros Socorros",
+            "topicos": [
+              "Cuidados iniciais com a vítima",
+              "Quando chamar o socorro",
+              "Engasgo",
+              "Sangramentos, fraturas e queimaduras",
+              "Desmaio, convulsões e intoxicações",
+              "Suporte básico de vida"
+            ]
+          },
+          {
+            "nome": "SUS",
+            "topicos": [
+              "História, princípios e diretrizes do SUS",
+              "Lei 8.080/1990",
+              "Lei 8.142/1990",
+              "Decreto 7.508/2011",
+              "Redes de Atenção à Saúde",
+              "Saúde na Constituição: arts. 196 a 200",
+              "Lei Complementar 840/2011",
+              "Política Nacional de Atenção Básica",
+              "Promoção da Saúde",
+              "Política Nacional de Humanização",
+              "Vigilância em saúde",
+              "Notificação compulsória",
+              "Sistemas de informação em saúde"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "seap-pe-2026",
+    "fonte": {
+      "titulo": "Edital 1, item 20.2.3, conhecimentos gerais",
+      "url": "https://www.cebraspe.org.br/concursos/SEAP_PE_26",
+      "tipo": "edital",
+      "conferido_em": "2026-12-29"
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "materias": [
+          {
+            "nome": "Língua Portuguesa",
+            "topicos": [
+              "Compreensão e interpretação de textos",
+              "Tipos e gêneros textuais",
+              "Emprego das letras",
+              "Acentuação gráfica",
+              "Coesão textual: referência, substituição e conectores",
+              "Correlação de tempos e modos verbais",
+              "Coordenação",
+              "Subordinação",
+              "Pontuação",
+              "Concordância verbal e nominal",
+              "Crase",
+              "Colocação dos pronomes átonos",
+              "Substituição de palavras e trechos",
+              "Retextualização e níveis de formalidade"
+            ]
+          },
+          {
+            "nome": "Ética no Serviço Público",
+            "topicos": [
+              "Ética e moral",
+              "Princípios e valores",
+              "Ética e democracia",
+              "Ética e função pública",
+              "Lei 8.112/1990: sindicância",
+              "Processo administrativo disciplinar",
+              "Decreto 46.852/2018"
+            ]
+          },
+          {
+            "nome": "Legislação Estadual",
+            "topicos": [
+              "Código Penitenciário de Pernambuco: Lei 15.755/2016",
+              "Lei Complementar 106/2007",
+              "Constituição de Pernambuco",
+              "Lei Complementar 422/2019",
+              "Lei Complementar 150/2009",
+              "Lei 6.123/1968",
+              "Lei Complementar 487/2022",
+              "Emenda constitucional 53/2020"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "topicos": [
+              "Windows",
+              "Textos, planilhas e apresentações",
+              "Internet e intranet",
+              "Navegadores",
+              "Correio eletrônico",
+              "Busca na internet",
+              "Redes sociais e grupos de discussão",
+              "Arquivos, pastas e programas",
+              "Segurança da informação",
+              "LGPD"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "gm-salvador-2026",
+    "fonte": {
+      "titulo": "Edital 02/2026, Anexo I, Módulo I",
+      "url": "https://conhecimento.fgv.br/concursos/pmsguarda2026",
+      "tipo": "edital",
+      "conferido_em": "2026-12-29"
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "materias": [
+          {
+            "nome": "Língua Portuguesa",
+            "topicos": [
+              "Textos argumentativos",
+              "Construção e progressão textual",
+              "Coesão, coerência e intertextualidade",
+              "Reescritura de frases",
+              "Domínio vocabular",
+              "Estrangeirismos",
+              "Classes de palavras",
+              "Sintaxe e pontuação",
+              "Variação linguística",
+              "Denotação e conotação",
+              "Nova ortografia"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico-Matemático",
+            "topicos": [
+              "Proposições e equivalências lógicas",
+              "Problemas de raciocínio",
+              "Diagramas lógicos, tabelas e gráficos",
+              "Conjuntos",
+              "Números e operações",
+              "Unidades de medida",
+              "Plano cartesiano",
+              "Equações e sistemas do 1º grau",
+              "Porcentagem e proporcionalidade",
+              "Sequências e progressões",
+              "Juros",
+              "Geometria básica",
+              "Triângulo retângulo",
+              "Comprimento, área e volume",
+              "Contagem e probabilidade"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "topicos": [
+              "Arquivos digitais e PDF",
+              "Windows 11",
+              "Editores de texto",
+              "Localização e substituição",
+              "Word",
+              "Planilhas e Excel",
+              "Internet e navegação segura",
+              "Senhas e criptografia",
+              "Navegadores e buscas",
+              "Upload e download"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "anpd-2026",
+    "fonte": {
+      "titulo": "Edital 1, item 17.2.2, conhecimentos básicos pra todos os cargos",
+      "url": "https://www.cebraspe.org.br/concursos/ANPD_26",
+      "tipo": "edital",
+      "conferido_em": "2026-12-29"
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "materias": [
+          {
+            "nome": "Língua Portuguesa",
+            "topicos": [
+              "Compreensão e interpretação de textos",
+              "Tipos e gêneros textuais",
+              "Ortografia oficial",
+              "Coesão textual: referência, substituição e conectores",
+              "Tempos e modos verbais",
+              "Classes de palavras",
+              "Coordenação",
+              "Subordinação",
+              "Pontuação",
+              "Concordância verbal e nominal",
+              "Regência verbal e nominal",
+              "Crase",
+              "Colocação dos pronomes átonos",
+              "Significação das palavras",
+              "Substituição de palavras e trechos",
+              "Reorganização de orações e períodos",
+              "Reescrita em outros gêneros e níveis de formalidade",
+              "Correspondência oficial"
+            ]
+          },
+          {
+            "nome": "Ética Pública",
+            "topicos": [
+              "Decreto 1.171/1994",
+              "Deveres profissionais: Lei 8.112/1990",
+              "Conflito de interesses: Lei 12.813/2013",
+              "Impedimento e suspeição: Lei 9.784/1999"
+            ]
+          },
+          {
+            "nome": "Regulação e Agências Reguladoras",
+            "topicos": [
+              "O papel regulador do Estado",
+              "Falhas de mercado e de governo",
+              "Lei das Agências: 13.848/2019",
+              "Governança regulatória",
+              "Agenda Regulatória",
+              "Avaliação de resultado regulatório",
+              "Regulação responsiva",
+              "Agências federais: estrutura e autonomia",
+              "Transformação digital e regulação",
+              "LINDB: arts. 20 a 30",
+              "Lei da Liberdade Econômica"
+            ]
+          },
+          {
+            "nome": "Direito Administrativo",
+            "topicos": [
+              "Princípios da administração pública",
+              "Ato administrativo",
+              "Agentes públicos",
+              "Poderes da administração",
+              "Organização administrativa",
+              "Controle da administração",
+              "Improbidade administrativa",
+              "Processo administrativo: Lei 9.784/1999",
+              "Delegação e avocação",
+              "Lei de Acesso à Informação",
+              "Lei 9.986/2000"
+            ]
+          },
+          {
+            "nome": "Proteção de Dados e Ambiente Digital",
+            "topicos": [
+              "Privacidade como direito fundamental",
+              "LGPD: conceitos e aplicação",
+              "Dados sensíveis e anonimizados",
+              "Princípios da proteção de dados",
+              "Hipóteses legais de tratamento",
+              "Direitos dos titulares",
+              "Agentes de tratamento",
+              "Encarregado: Resolução 18/2024",
+              "Incidentes de segurança",
+              "Transferência internacional",
+              "Fiscalização e sanções",
+              "Dados no setor público",
+              "Lei 15.211/2025",
+              "Decreto 12.880/2026",
+              "Aferição de idade e supervisão parental"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "bacen-2026",
+    "fonte": {
+      "titulo": "Editais de auditor e de técnico, Módulo I",
+      "url": "https://conhecimento.fgv.br/concursos/bcb26",
+      "tipo": "edital",
+      "conferido_em": "2026-12-29"
+    },
+    "cargos": [
+      {
+        "nome": "Auditor",
+        "materias": [
+          {
+            "nome": "Língua Portuguesa",
+            "topicos": [
+              "Compreensão e interpretação de textos",
+              "Tipos e gêneros textuais",
+              "Ortografia oficial",
+              "Coesão textual: referência, substituição e conectores",
+              "Tempos e modos verbais",
+              "Classes de palavras",
+              "Coordenação",
+              "Subordinação",
+              "Pontuação",
+              "Concordância verbal e nominal",
+              "Regência verbal e nominal",
+              "Crase",
+              "Colocação dos pronomes átonos",
+              "Significação das palavras",
+              "Substituição de palavras e trechos",
+              "Reorganização de orações e períodos",
+              "Reescrita em outros gêneros e níveis de formalidade"
+            ]
+          },
+          {
+            "nome": "Língua Inglesa",
+            "topicos": [
+              "Interpretação de textos em inglês",
+              "Vocabulário e estruturas gramaticais",
+              "Ideias principais e secundárias",
+              "Informações explícitas e inferências",
+              "Relações entre textos"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico-Matemático",
+            "topicos": [
+              "Proposições, conectivos e equivalências",
+              "Quantificadores e predicados",
+              "Conjuntos e diagramas",
+              "Números, porcentagem e juros",
+              "Proporcionalidade",
+              "Medidas",
+              "Estrutura lógica de relações",
+              "Gráficos e tabelas",
+              "Problemas aritméticos, geométricos e matriciais",
+              "Contagem e probabilidade",
+              "Geometria básica",
+              "Média, moda, mediana e desvio padrão",
+              "Plano cartesiano"
+            ]
+          },
+          {
+            "nome": "Legislação e Ética",
+            "topicos": [
+              "Princípios éticos da Administração Pública",
+              "Conflito de interesses",
+              "Deveres e vedações do servidor",
+              "Processo administrativo disciplinar",
+              "Improbidade: Lei 8.429/1992",
+              "Lei Anticorrupção: 12.846/2013",
+              "Acordo de leniência",
+              "Lei 8.112/1990"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Técnico",
+        "materias": [
+          {
+            "nome": "Língua Portuguesa",
+            "topicos": [
+              "Compreensão e interpretação de textos",
+              "Tipos e gêneros textuais",
+              "Ortografia oficial",
+              "Coesão textual: referência, substituição e conectores",
+              "Tempos e modos verbais",
+              "Classes de palavras",
+              "Coordenação",
+              "Subordinação",
+              "Pontuação",
+              "Concordância verbal e nominal",
+              "Regência verbal e nominal",
+              "Crase",
+              "Colocação dos pronomes átonos",
+              "Significação das palavras",
+              "Substituição de palavras e trechos",
+              "Reorganização de orações e períodos",
+              "Reescrita em outros gêneros e níveis de formalidade"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico-Matemático",
+            "topicos": [
+              "Lógica proposicional",
+              "Equivalência e negação lógica",
+              "Lógica de argumentação",
+              "Sequências e padrões",
+              "Análise combinatória",
+              "Probabilidade",
+              "Conjuntos e diagrama de Venn",
+              "Médias, moda, mediana e dispersão",
+              "Juros simples e compostos",
+              "Descontos",
+              "Séries de pagamentos",
+              "SAC, Price e misto",
+              "VPL, TIR e payback"
+            ]
+          },
+          {
+            "nome": "Letramento em Tecnologia",
+            "topicos": [
+              "Bancos de dados: conceitos",
+              "Modelagem de dados",
+              "Chaves primárias e estrangeiras",
+              "Noções de SQL",
+              "Bancos relacionais e NoSQL",
+              "Princípios da segurança da informação",
+              "Autenticação e controle de acesso",
+              "Ameaças e vulnerabilidades",
+              "Medidas de proteção e backup",
+              "LGPD",
+              "Inteligência Artificial: conceitos",
+              "Aprendizado de máquina",
+              "IA generativa",
+              "Limites, ética e supervisão da IA"
+            ]
+          },
+          {
+            "nome": "Cidadania",
+            "topicos": [
+              "Ética e moral",
+              "Princípios e valores",
+              "Ética e democracia",
+              "Ética e função pública",
+              "Decreto 1.171/1994",
+              "Lei 8.112/1990: regime disciplinar",
+              "Lei 8.429/1992"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

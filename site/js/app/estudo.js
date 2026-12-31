@@ -1,0 +1,17 @@
+// Gerado de src/dominio/estudo.ts por scripts/gera-site.mjs. Não edite aqui.
+import { diasEntre } from './datas.js';
+
+export const idDoTopico = (prova        , materia        , topico        ) => `${prova}|${materia}|${topico}`;
+
+/** Um tópico por vez, trocando de matéria a cada dia. `pulos` é quantas vezes a pessoa pediu outro. */
+export function sugestao(prova        , materias                    , fora                     , hoje        , pulos = 0)                  {
+  const fila = materias
+    .map((m) => ({ materia: m.nome, sobra: m.topicos.filter((t) => !fora.has(idDoTopico(prova, m.nome, t))) }))
+    .filter((m) => m.sobra.length > 0);
+  if (!fila.length) return null;
+  const n = Math.max(0, diasEntre('2026-01-01', hoje)) + pulos;
+  const { materia, sobra } = fila[n % fila.length];
+  // Deu a volta em todas as matérias: passa pro tópico seguinte.
+  const titulo = sobra[Math.floor(pulos / fila.length) % sobra.length];
+  return { id: idDoTopico(prova, materia, titulo), titulo, materia };
+}

@@ -1,56 +1,69 @@
-# Welcome to your Expo app 👋
+<p align="center">
+  <img src="site/previa.png" width="100%" alt="Estudou? Bate o ponto. Poc carimba o cartão de estudos da semana.">
+</p>
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+<h1 align="center">Bate-Ponto</h1>
 
-## Get started
+<p align="center">
+  Um caderno de estudos para Android, iOS e web.<br>
+  Você escolhe a meta do dia. Quando você chega lá, o Poc carimba o cartão.
+</p>
 
-1. Install dependencies
+<p align="center">
+  <a href="https://batepontoapp.vercel.app/"><strong>Conheça o projeto</strong></a>
+  &nbsp; · &nbsp; <a href="#como-rodar">Como rodar</a>
+  &nbsp; · &nbsp; <a href="OPERACAO.md">Integrações e distribuição</a>
+</p>
 
-   ```bash
-   npm install
-   ```
+## Uma semana com o Poc
 
-2. Start the app
+<p align="center">
+  <img src="site/telas/hoje.webp" width="23%" alt="Hoje com o cartão da semana e a meta diária">
+  <img src="site/telas/plano.webp" width="23%" alt="Plano de estudos organizado por dia">
+  <img src="site/telas/provas.webp" width="23%" alt="Provas e pastas de matérias">
+  <img src="site/telas/lembretes.webp" width="23%" alt="Lista de lembretes do dia">
+</p>
 
-   ```bash
-   npx expo start
-   ```
+- **Hoje** · Use o cronômetro ou registre o tempo que já estudou. Cada sessão conta para a meta do dia.
+- **Plano** · Distribua as matérias pelos dias livres da semana, levando em conta o peso de cada uma e o prazo até a prova.
+- **Provas e revisão** · Consulte os tópicos e as fontes de cada prova. Crie cartas de revisão e volte amanhã às que errou.
+- **Lembretes** · Anote os compromissos da rotina junto com as próximas revisões.
 
-In the output, you'll find options to open the app in a
+Experimente pedir ao Poc **“monta a semana sem quinta”** ou **“me lembra de revisar amanhã às 9h”**. Ele mostra a proposta e você decide se quer salvar. Esses comandos funcionam no aparelho, mesmo sem a IA remota.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Como rodar
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Clone o projeto com Git. Para os comandos abaixo, use Node.js 24 (a partir da versão 24.3) ou 26 e npm.
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```sh
+git clone https://github.com/pedrotescaro/bateponto.git
+cd bateponto
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+### Site de apresentação
 
-### Other setup steps
+Rode `npm run site` e abra [localhost:4173](http://localhost:4173). O site funciona sem instalar dependências ou configurar uma conta.
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+### Aplicativo
 
-## Learn more
+1. Rode `npm ci` para instalar as dependências.
+2. Configure a autenticação por e-mail e aplique as [migrações](supabase/migrations) no seu projeto Supabase seguindo o [guia de configuração](OPERACAO.md).
+3. Copie [`.env.example`](.env.example) para `.env.local` e preencha `EXPO_PUBLIC_SUPABASE_URL` e `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.
+4. Rode `npm run web` para abrir no navegador. Para testar no celular, use `npm run celular` e leia o QR com o Expo Go na mesma rede Wi-Fi.
 
-To learn more about developing your project with Expo, look at the following resources:
+O app pede login no primeiro acesso. O caderno fica salvo em SQLite no aparelho. Para sincronizar, vincule o caderno em **Minha conta e backup**. A IA remota é opcional e vem desativada no arquivo de exemplo.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+> Guarde o backup manual em um lugar privado. Ele contém suas notas e seus horários em texto sem criptografia.
 
-## Join the community
+## Desenvolvimento
 
-Join our community of developers creating universal apps.
+O app usa **React Native**, **Expo SDK 58**, **Expo Router** e **TypeScript**. O [site](site) usa HTML, CSS e JavaScript e compartilha os desenhos e as regras de estudo do app.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+| Comando | O que faz |
+| --- | --- |
+| `npm run lint` | Analisa o código com ESLint |
+| `npm run tipos` | Verifica os tipos com TypeScript |
+| `npm test -- --runInBand` | Executa os testes com Jest |
+| `npm run site:gera` | Atualiza os arquivos compartilhados com o site |
+
+[Guia de testes e distribuição](OPERACAO.md) · [Licença MIT](LICENSE)

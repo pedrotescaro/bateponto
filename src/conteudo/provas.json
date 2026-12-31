@@ -1,0 +1,2156 @@
+[
+  {
+    "id": "sp-aguas-2026",
+    "nome": "SP Águas 2026",
+    "banca": "FGV",
+    "data": "2027-01-31",
+    "fontes": [
+      {
+        "titulo": "Edital 01/2026, retificado em 17/12/2026",
+        "url": "https://conhecimento.fgv.br/concursos/spaguas26",
+        "tipo": "edital",
+        "conferido_em": "2026-12-27"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 01/2026, itens 10 e 11 e Anexo II",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_sp_aguas_versao-final-revisao-comissao-retificacao-1-17.12.26.pdf",
+          "tipo": "edital",
+          "conferido_em": "2026-12-27"
+        },
+        "regras": [
+          {
+            "titulo": "De manhã",
+            "texto": "Objetiva das 8h às 12h. Os portões fecham às 7h30."
+          },
+          {
+            "titulo": "À tarde",
+            "texto": "Discursiva das 15h às 19h. Os portões fecham às 14h30."
+          },
+          {
+            "titulo": "Objetiva",
+            "texto": "70 questões, 1 ponto cada: 20 gerais e 50 específicas."
+          },
+          {
+            "titulo": "Pra passar na objetiva",
+            "texto": "Pelo menos 8 acertos nas gerais e 20 nas específicas."
+          },
+          {
+            "titulo": "Discursiva",
+            "texto": "2 questões de até 40 linhas. Pelo menos 10 dos 20 pontos em cada uma."
+          }
+        ],
+        "objetiva": [
+          {
+            "nome": "Conhecimentos específicos",
+            "questoes": 50,
+            "peso": 50,
+            "materias": [
+              "Específicos"
+            ]
+          },
+          {
+            "nome": "Conhecimentos gerais",
+            "questoes": 20,
+            "peso": 20,
+            "materias": [
+              "Pensamento analítico e ciência de dados",
+              "Recursos hídricos e legislação",
+              "Estado, Direito Administrativo e ética",
+              "Transformação digital"
+            ]
+          }
+        ],
+        "calendario": [
+          {
+            "nome": "Fim das inscrições",
+            "data": "2026-12-21"
+          },
+          {
+            "nome": "Locais de prova",
+            "data": "2027-01-25"
+          },
+          {
+            "nome": "Prova",
+            "data": "2027-01-31"
+          },
+          {
+            "nome": "Gabarito preliminar",
+            "data": "2027-02-01"
+          },
+          {
+            "nome": "Resultado da objetiva",
+            "data": "2027-03-24"
+          }
+        ]
+      }
+    },
+    "cargos": [
+      {
+        "nome": "Analista, TI e Ciência de Dados",
+        "turno": "das 8h às 12h e das 15h às 19h",
+        "quadro": "unico"
+      },
+      {
+        "nome": "Analista, Administração Pública",
+        "turno": "das 8h às 12h e das 15h às 19h",
+        "quadro": "unico"
+      },
+      {
+        "nome": "Analista, Direito",
+        "turno": "das 8h às 12h e das 15h às 19h",
+        "quadro": "unico"
+      },
+      {
+        "nome": "Analista, Econômico-Financeira",
+        "turno": "das 8h às 12h e das 15h às 19h",
+        "quadro": "unico"
+      },
+      {
+        "nome": "Especialista, Monitoramento Hidrológico",
+        "turno": "das 8h às 12h e das 15h às 19h",
+        "quadro": "unico"
+      },
+      {
+        "nome": "Especialista, Gestão de Recursos Hídricos",
+        "turno": "das 8h às 12h e das 15h às 19h",
+        "quadro": "unico"
+      },
+      {
+        "nome": "Especialista, Gestão Ambiental",
+        "turno": "das 8h às 12h e das 15h às 19h",
+        "quadro": "unico"
+      },
+      {
+        "nome": "Especialista, Direito e Regulação",
+        "turno": "das 8h às 12h e das 15h às 19h",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "são paulo sp agência recursos hídricos"
+  },
+  {
+    "id": "cetesb-2026",
+    "nome": "CETESB 2026",
+    "banca": "FCC",
+    "data": "2027-03-07",
+    "data_antiga": "2027-02-21",
+    "fontes": [
+      {
+        "titulo": "Editais 06/2026 e 07/2026, de 15/12/2026",
+        "url": "https://www.concursosfcc.com.br/concursos/cetes126/index.html",
+        "tipo": "edital",
+        "conferido_em": "2026-12-27"
+      },
+      {
+        "titulo": "Retificação 05/2026 do conteúdo programático",
+        "tipo": "edital",
+        "url": "https://www.concursosfcc.com.br/concursos/cetes126/cetes126_edital_05_retificacao.pdf",
+        "conferido_em": "2026-12-28"
+      }
+    ],
+    "quadros": {
+      "superior": {
+        "fonte": {
+          "titulo": "Editais 01/2026 e 06/2026",
+          "url": "https://www.concursosfcc.com.br/concursos/cetes126/edital_01_2026_10_27__abertura_de_inscricao_ensino_superior_final.pdf",
+          "tipo": "edital",
+          "conferido_em": "2026-12-27"
+        },
+        "regras": [
+          {
+            "titulo": "Quando",
+            "texto": "Tudo numa tarde só, com 4h30 de prova. A hora sai no edital de convocação."
+          },
+          {
+            "titulo": "Objetiva",
+            "texto": "60 questões: 30 de básicos, com peso 1, e 30 de específicos, com peso 2."
+          },
+          {
+            "titulo": "Pra passar na objetiva",
+            "texto": "Média 5 ou mais, já com os pesos."
+          },
+          {
+            "titulo": "Redação",
+            "texto": "Uma, de 20 a 30 linhas. Nota 5 ou mais."
+          }
+        ],
+        "objetiva": [
+          {
+            "nome": "Conhecimentos específicos",
+            "questoes": 30,
+            "peso": 2,
+            "materias": [
+              "Específicos"
+            ]
+          },
+          {
+            "nome": "Conhecimentos básicos",
+            "questoes": 30,
+            "peso": 1,
+            "materias": [
+              "Língua Portuguesa",
+              "Raciocínio Lógico",
+              "Informática",
+              "Administração Pública"
+            ]
+          }
+        ],
+        "calendario": [
+          {
+            "nome": "Fim das inscrições",
+            "data": "2027-01-11"
+          },
+          {
+            "nome": "Último dia pra pagar",
+            "data": "2027-01-12"
+          },
+          {
+            "nome": "Locais e hora da prova",
+            "data": "2027-02-05"
+          },
+          {
+            "nome": "Prova",
+            "data": "2027-03-07"
+          },
+          {
+            "nome": "Gabarito",
+            "data": "2027-03-08"
+          },
+          {
+            "nome": "Resultado preliminar",
+            "data": "2027-04-08"
+          }
+        ]
+      },
+      "medio": {
+        "fonte": {
+          "titulo": "Editais 02/2026 e 07/2026",
+          "url": "https://www.concursosfcc.com.br/concursos/cetes126/edital_02_2026_10_27_abertura_de_inscricao_ensino_medio_e_tecnico_final.pdf",
+          "tipo": "edital",
+          "conferido_em": "2026-12-27"
+        },
+        "regras": [
+          {
+            "titulo": "Quando",
+            "texto": "De manhã, com 3 horas de prova. A hora sai no edital de convocação."
+          },
+          {
+            "titulo": "Objetiva",
+            "texto": "60 questões: 30 de básicos, com peso 1, e 30 de específicos, com peso 2."
+          },
+          {
+            "titulo": "Pra passar",
+            "texto": "Média 5 ou mais, já com os pesos."
+          },
+          {
+            "titulo": "Redação",
+            "texto": "Não tem."
+          }
+        ],
+        "objetiva": [
+          {
+            "nome": "Conhecimentos específicos",
+            "questoes": 30,
+            "peso": 2,
+            "materias": [
+              "Específicos"
+            ]
+          },
+          {
+            "nome": "Conhecimentos básicos",
+            "questoes": 30,
+            "peso": 1,
+            "materias": [
+              "Língua Portuguesa",
+              "Matemática e Raciocínio Lógico",
+              "Informática",
+              "Administração Pública"
+            ]
+          }
+        ],
+        "calendario": [
+          {
+            "nome": "Fim das inscrições",
+            "data": "2027-01-11"
+          },
+          {
+            "nome": "Último dia pra pagar",
+            "data": "2027-01-12"
+          },
+          {
+            "nome": "Locais e hora da prova",
+            "data": "2027-02-05"
+          },
+          {
+            "nome": "Prova",
+            "data": "2027-03-07"
+          },
+          {
+            "nome": "Gabarito",
+            "data": "2027-03-08"
+          },
+          {
+            "nome": "Resultado preliminar",
+            "data": "2027-03-29"
+          }
+        ]
+      }
+    },
+    "cargos": [
+      {
+        "nome": "Analista de TI, Sistemas",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Outro cargo de nível superior",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Técnico Administrativo",
+        "turno": "de manhã",
+        "quadro": "medio"
+      },
+      {
+        "nome": "Técnico Ambiental, Eletrônica",
+        "turno": "de manhã",
+        "quadro": "medio"
+      },
+      {
+        "nome": "Técnico Ambiental, Meio Ambiente",
+        "turno": "de manhã",
+        "quadro": "medio"
+      },
+      {
+        "nome": "Técnico Ambiental, Química",
+        "turno": "de manhã",
+        "quadro": "medio"
+      },
+      {
+        "nome": "Advogado",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Analista administrativo, Administração",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Analista administrativo, Contabilidade",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Analista administrativo, Psicologia",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Analista ambiental, Biologia",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Analista ambiental, Engenharia Agronômica",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Analista ambiental, Engenharia Ambiental e Sanitária",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Analista ambiental, Engenharia Civil",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Analista ambiental, Engenharia Florestal",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Analista ambiental, Engenharia Mecânica",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Analista ambiental, Engenharia Química",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Analista ambiental, Oceanografia",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Analista ambiental, Geografia",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Analista ambiental, Geologia",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Analista ambiental, Química",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Analista de TI, Redes e Telecomunicações",
+        "turno": "à tarde",
+        "quadro": "superior"
+      },
+      {
+        "nome": "Engenheiro, Engenharia Civil",
+        "turno": "à tarde",
+        "quadro": "superior"
+      }
+    ],
+    "busca": "são paulo sp ambiental companhia"
+  },
+  {
+    "id": "enem",
+    "nome": "Enem",
+    "banca": "Inep",
+    "data": null,
+    "fontes": [
+      {
+        "titulo": "Página do Enem no site do Inep",
+        "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+        "tipo": "banca",
+        "conferido_em": "2026-12-27"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Perguntas frequentes do Inep, sobre o Enem 2026",
+          "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/perguntas-frequentes",
+          "tipo": "banca",
+          "conferido_em": "2026-12-27"
+        },
+        "regras": [
+          {
+            "titulo": "No total",
+            "texto": "180 questões objetivas e uma redação, em dois dias."
+          },
+          {
+            "titulo": "1º dia",
+            "texto": "Linguagens, redação e ciências humanas. São 5h30 de prova."
+          },
+          {
+            "titulo": "2º dia",
+            "texto": "Ciências da natureza e matemática. São 5 horas de prova."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "ultima": {
+      "data": "2026-11-08",
+      "nome": "1º dia",
+      "fonte": {
+        "titulo": "Cronograma do Enem 2026, no site do Inep",
+        "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/perguntas-frequentes",
+        "tipo": "banca",
+        "conferido_em": "2026-12-29"
+      }
+    },
+    "busca": "vestibular exame nacional ensino médio"
+  },
+  {
+    "id": "fuvest",
+    "nome": "FUVEST",
+    "banca": "FUVEST",
+    "data": null,
+    "ultima": {
+      "data": "2026-11-01",
+      "nome": "1ª fase",
+      "fonte": {
+        "titulo": "Guia de Provas FUVEST 2027",
+        "url": "https://www.fuvest.br/wp-content/uploads/fuvest2027-guia-provas.pdf",
+        "tipo": "banca",
+        "conferido_em": "2026-12-29"
+      }
+    },
+    "fontes": [
+      {
+        "titulo": "FUVEST, tipos de prova da 2ª fase de 2028",
+        "url": "https://www.fuvest.br/fuvest-2028-fuvest-anuncia-mudancas-na-2a-fase-do-vestibular-a-partir-do-proximo-ano/",
+        "tipo": "banca",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Guia de Provas FUVEST 2027",
+          "url": "https://www.fuvest.br/wp-content/uploads/fuvest2027-guia-provas.pdf",
+          "tipo": "banca",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "1ª fase",
+            "texto": "Em 2026 foram 80 questões de múltipla escolha, num dia só, em até 5 horas."
+          },
+          {
+            "titulo": "Pra ir pra 2ª fase",
+            "texto": "Em 2026 precisava acertar pelo menos 24 das 80, além de ficar entre os 4 por vaga."
+          },
+          {
+            "titulo": "2ª fase, 1º dia",
+            "texto": "No vestibular 2028 são 8 questões de linguagens e a redação, iguais pra todo mundo."
+          },
+          {
+            "titulo": "2ª fase, 2º dia",
+            "texto": "No vestibular 2028 são 10 questões, com 6 tipos de prova. O seu depende do curso."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "vestibular usp são paulo"
+  },
+  {
+    "id": "dpe-sp-2026",
+    "nome": "Defensoria de SP, defensor",
+    "banca": "FCC",
+    "data": "2027-01-10",
+    "fontes": [
+      {
+        "titulo": "Edital 02/2026, de convocação",
+        "url": "https://www.concursosfcc.com.br/concursos/dpesp126/index.html",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 02/2026, de convocação",
+          "url": "https://www.concursosfcc.com.br/concursos/dpesp126/index.html",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "são paulo dpe jurídica"
+  },
+  {
+    "id": "pericia-ma-2026",
+    "nome": "Perícia Oficial do Maranhão",
+    "banca": "Cebraspe",
+    "data": "2027-01-10",
+    "fontes": [
+      {
+        "titulo": "Edital 6, sobre as provas",
+        "url": "https://www.cebraspe.org.br/concursos/PERICIA_OFICIAL_MA_26",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 6, sobre as provas",
+          "url": "https://www.cebraspe.org.br/concursos/PERICIA_OFICIAL_MA_26",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "ma perito legista criminal polícia segurança",
+    "cargo_livre": true
+  },
+  {
+    "id": "tce-go-2026",
+    "nome": "TCE de Goiás",
+    "banca": "FCC",
+    "data": "2027-01-17",
+    "fontes": [
+      {
+        "titulo": "Edital 05/2026, de convocação",
+        "url": "https://www.concursosfcc.com.br/concursos/tcego125/index.html",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 05/2026, de convocação",
+          "url": "https://www.concursosfcc.com.br/concursos/tcego125/index.html",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "tribunal de contas go controle externo",
+    "cargo_livre": true
+  },
+  {
+    "id": "trt8-2026",
+    "nome": "TRT-8, Pará e Amapá",
+    "banca": "FCC",
+    "data": "2027-01-17",
+    "fontes": [
+      {
+        "titulo": "Edital 04/2026, de convocação",
+        "url": "https://www.concursosfcc.com.br/concursos/trt8r126/index.html",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 04/2026, de convocação",
+          "url": "https://www.concursosfcc.com.br/concursos/trt8r126/index.html",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "tribunal regional do trabalho pa ap belém macapá",
+    "cargo_livre": true
+  },
+  {
+    "id": "camara-2026",
+    "nome": "Câmara dos Deputados, analista",
+    "banca": "Cebraspe",
+    "data": "2027-01-17",
+    "fontes": [
+      {
+        "titulo": "Edital 8, sobre as provas",
+        "url": "https://www.cebraspe.org.br/concursos/CD_26_ANALISTA",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 8, sobre as provas",
+          "url": "https://www.cebraspe.org.br/concursos/CD_26_ANALISTA",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "federal legislativo brasília congresso",
+    "cargo_livre": true
+  },
+  {
+    "id": "pm-al-2026",
+    "nome": "PM de Alagoas",
+    "banca": "Cebraspe",
+    "data": "2027-01-17",
+    "fontes": [
+      {
+        "titulo": "Edital 19, de 29/12/2026",
+        "url": "https://www.cebraspe.org.br/concursos/PM_AL_26",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 19, de 29/12/2026",
+          "url": "https://www.cebraspe.org.br/concursos/PM_AL_26",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "polícia militar al soldado oficial segurança",
+    "cargo_livre": true
+  },
+  {
+    "id": "gm-salvador-2026",
+    "nome": "Guarda Civil de Salvador",
+    "banca": "FGV",
+    "data": "2027-01-17",
+    "fontes": [
+      {
+        "titulo": "Edital 02/2026, item 9.1",
+        "url": "https://conhecimento.fgv.br/concursos/pmsguarda2026",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 02/2026, item 9.1",
+          "url": "https://conhecimento.fgv.br/concursos/pmsguarda2026",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "As gerais já estão aqui, tiradas do edital. As específicas você põe."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "municipal bahia ba segurança prefeitura"
+  },
+  {
+    "id": "tj-pb-2026",
+    "nome": "TJ da Paraíba, analista",
+    "banca": "FGV",
+    "data": "2027-01-24",
+    "fontes": [
+      {
+        "titulo": "Edital retificado, item 10.1",
+        "url": "https://conhecimento.fgv.br/concursos/tjpb26",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital retificado, item 10.1",
+          "url": "https://conhecimento.fgv.br/concursos/tjpb26",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "tribunal de justiça pb",
+    "cargo_livre": true
+  },
+  {
+    "id": "tj-ap-juiz-2026",
+    "nome": "TJ do Amapá, juiz",
+    "banca": "FGV",
+    "data": "2027-01-24",
+    "fontes": [
+      {
+        "titulo": "Edital retificado, item 10.1",
+        "url": "https://conhecimento.fgv.br/concursos/tjap26",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital retificado, item 10.1",
+          "url": "https://conhecimento.fgv.br/concursos/tjap26",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "tribunal de justiça ap magistratura"
+  },
+  {
+    "id": "banestes-2026",
+    "nome": "Banestes 2026",
+    "banca": "FCC",
+    "data": "2027-01-24",
+    "fontes": [
+      {
+        "titulo": "Edital 01/2026, item 10.2",
+        "url": "https://www.concursosfcc.com.br/concursos/banes126/index.html",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 01/2026, item 10.2",
+          "url": "https://www.concursosfcc.com.br/concursos/banes126/index.html",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "banco do estado do espírito santo es técnico bancário",
+    "cargo_livre": true
+  },
+  {
+    "id": "banestes-seguros-2026",
+    "nome": "Banestes Seguros",
+    "banca": "FCC",
+    "data": "2027-01-24",
+    "fontes": [
+      {
+        "titulo": "Edital 02/2026, item 10.1",
+        "url": "https://www.concursosfcc.com.br/concursos/banes126/index.html",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 02/2026, item 10.1",
+          "url": "https://www.concursosfcc.com.br/concursos/banes126/index.html",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "banco espírito santo es",
+    "cargo_livre": true
+  },
+  {
+    "id": "cbm-al-2026",
+    "nome": "Bombeiros de Alagoas",
+    "banca": "Cebraspe",
+    "data": "2027-01-24",
+    "fontes": [
+      {
+        "titulo": "Edital 1, Anexo I",
+        "url": "https://www.cebraspe.org.br/concursos/CBM_AL_26",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 1, Anexo I",
+          "url": "https://www.cebraspe.org.br/concursos/CBM_AL_26",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "corpo de bombeiros militar al segurança",
+    "cargo_livre": true
+  },
+  {
+    "id": "trt4-2026",
+    "nome": "TRT-4, Rio Grande do Sul",
+    "banca": "FCC",
+    "data": "2027-01-31",
+    "fontes": [
+      {
+        "titulo": "Edital 01/2026, item 11.1",
+        "url": "https://www.concursosfcc.com.br/concursos/trt4r125/index.html",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 01/2026, item 11.1",
+          "url": "https://www.concursosfcc.com.br/concursos/trt4r125/index.html",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "tribunal regional do trabalho rs porto alegre",
+    "cargo_livre": true
+  },
+  {
+    "id": "tj-sc-juiz-2026",
+    "nome": "TJ de Santa Catarina, juiz",
+    "banca": "FGV",
+    "data": "2027-01-31",
+    "fontes": [
+      {
+        "titulo": "Edital 33/2026, item 12.1",
+        "url": "https://conhecimento.fgv.br/concursos/tjscjuiz26",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 33/2026, item 12.1",
+          "url": "https://conhecimento.fgv.br/concursos/tjscjuiz26",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "tribunal de justiça sc magistratura"
+  },
+  {
+    "id": "banestes-2027",
+    "nome": "Banestes 2027",
+    "banca": "FCC",
+    "data": "2027-02-21",
+    "fontes": [
+      {
+        "titulo": "Edital 01/2027, item 10.2",
+        "url": "https://www.concursosfcc.com.br/concursos/banes226/index.html",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 01/2027, item 10.2",
+          "url": "https://www.concursosfcc.com.br/concursos/banes226/index.html",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "As gerais já estão aqui, tiradas do edital. As específicas mudam por cargo: põe as do seu."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "banco do estado do espírito santo es",
+    "cargo_livre": true
+  },
+  {
+    "id": "banescor-2027",
+    "nome": "Banescor",
+    "banca": "FCC",
+    "data": "2027-02-21",
+    "fontes": [
+      {
+        "titulo": "Edital 02/2027, item 10.1",
+        "url": "https://www.concursosfcc.com.br/concursos/banes226/index.html",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 02/2027, item 10.1",
+          "url": "https://www.concursosfcc.com.br/concursos/banes226/index.html",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "banco banestes corretora espírito santo es",
+    "cargo_livre": true
+  },
+  {
+    "id": "cro-pr-2026",
+    "nome": "CRO do Paraná",
+    "banca": "FGV",
+    "data": "2027-02-28",
+    "fontes": [
+      {
+        "titulo": "Edital retificado, item 10.1",
+        "url": "https://conhecimento.fgv.br/concursos/cropr",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital retificado, item 10.1",
+          "url": "https://conhecimento.fgv.br/concursos/cropr",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "conselho regional de odontologia pr",
+    "cargo_livre": true
+  },
+  {
+    "id": "dpe-pb-2026",
+    "nome": "Defensoria da Paraíba",
+    "banca": "FCC",
+    "data": "2027-02-28",
+    "fontes": [
+      {
+        "titulo": "Editais 01/2026 e 04/2026",
+        "url": "https://www.concursosfcc.com.br/concursos/dpepb126/index.html",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Editais 01/2026 e 04/2026",
+          "url": "https://www.concursosfcc.com.br/concursos/dpepb126/index.html",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "As gerais já estão aqui, tiradas do edital. As específicas mudam por cargo: põe as do seu."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "dpe pb jurídica",
+    "cargo_livre": true
+  },
+  {
+    "id": "dpe-am-2026",
+    "nome": "Defensoria do Amazonas, servidores",
+    "banca": "FCC",
+    "data": "2027-03-07",
+    "fontes": [
+      {
+        "titulo": "Edital 01/2026",
+        "url": "https://www.concursosfcc.com.br/concursos/dpeam124/index.html",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 01/2026",
+          "url": "https://www.concursosfcc.com.br/concursos/dpeam124/index.html",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "As gerais já estão aqui, tiradas do edital. As específicas mudam por cargo: põe as do seu."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "dpe am manaus",
+    "cargo_livre": true
+  },
+  {
+    "id": "pc-pe-2026",
+    "nome": "Polícia Civil de PE, agente e escrivão",
+    "banca": "Cebraspe",
+    "data": "2027-03-07",
+    "fontes": [
+      {
+        "titulo": "Edital 1, Anexo I",
+        "url": "https://www.cebraspe.org.br/concursos/PC_PE_26",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 1, Anexo I",
+          "url": "https://www.cebraspe.org.br/concursos/PC_PE_26",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "pcpe pernambuco segurança",
+    "cargo_livre": true
+  },
+  {
+    "id": "pc-pe-delegado-2026",
+    "nome": "Polícia Civil de PE, delegado",
+    "banca": "Cebraspe",
+    "data": "2027-03-14",
+    "fontes": [
+      {
+        "titulo": "Edital 1, Anexo I",
+        "url": "https://www.cebraspe.org.br/concursos/PC_PE_26",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 1, Anexo I",
+          "url": "https://www.cebraspe.org.br/concursos/PC_PE_26",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "pcpe pernambuco segurança"
+  },
+  {
+    "id": "receita-2026",
+    "nome": "Receita Federal",
+    "banca": "FGV",
+    "data": "2027-03-21",
+    "fontes": [
+      {
+        "titulo": "Edital, item 9.1",
+        "url": "https://conhecimento.fgv.br/concursos/rfb26",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital, item 9.1",
+          "url": "https://conhecimento.fgv.br/concursos/rfb26",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "rfb auditor analista fiscal federal",
+    "cargo_livre": true
+  },
+  {
+    "id": "seap-pe-2026",
+    "nome": "SEAP de Pernambuco",
+    "banca": "Cebraspe",
+    "data": "2027-03-21",
+    "fontes": [
+      {
+        "titulo": "Edital 1, Anexo I",
+        "url": "https://www.cebraspe.org.br/concursos/SEAP_PE_26",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 1, Anexo I",
+          "url": "https://www.cebraspe.org.br/concursos/SEAP_PE_26",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "As gerais já estão aqui, tiradas do edital. As específicas você põe."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "policial penal polícia penitenciária pe segurança"
+  },
+  {
+    "id": "sorocaba-2026",
+    "nome": "Prefeitura de Sorocaba",
+    "banca": "FCC",
+    "data": "2027-04-04",
+    "fontes": [
+      {
+        "titulo": "Edital 01/2026",
+        "url": "https://www.concursosfcc.com.br/concursos/pmsor126/index.html",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 01/2026",
+          "url": "https://www.concursosfcc.com.br/concursos/pmsor126/index.html",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Controlador Interno tem outra data. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "As gerais já estão aqui, tiradas do edital. As específicas mudam por cargo: põe as do seu."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "são paulo sp município",
+    "cargo_livre": true
+  },
+  {
+    "id": "dpe-rn-2026",
+    "nome": "Defensoria do RN, defensor",
+    "banca": "Cebraspe",
+    "data": "2027-04-04",
+    "fontes": [
+      {
+        "titulo": "Edital 1, Anexo I",
+        "url": "https://www.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 1, Anexo I",
+          "url": "https://www.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "dpe rio grande do norte natal jurídica"
+  },
+  {
+    "id": "bacen-2026",
+    "nome": "Banco Central",
+    "banca": "FGV",
+    "data": "2027-04-11",
+    "fontes": [
+      {
+        "titulo": "Editais de auditor e de técnico, item 9.1",
+        "url": "https://conhecimento.fgv.br/concursos/bcb26",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Editais de auditor e de técnico, item 9.1",
+          "url": "https://conhecimento.fgv.br/concursos/bcb26",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "As gerais já estão aqui, tiradas do edital. As específicas mudam por cargo: põe as do seu."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "Auditor",
+        "turno": "",
+        "quadro": "unico"
+      },
+      {
+        "nome": "Técnico",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "bacen bcb auditor técnico federal"
+  },
+  {
+    "id": "anpd-2026",
+    "nome": "ANPD",
+    "banca": "Cebraspe",
+    "data": "2027-04-18",
+    "fontes": [
+      {
+        "titulo": "Edital 1, Anexo I",
+        "url": "https://www.cebraspe.org.br/concursos/ANPD_26",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 1, Anexo I",
+          "url": "https://www.cebraspe.org.br/concursos/ANPD_26",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "As gerais já estão aqui, tiradas do edital. As específicas mudam por cargo: põe as do seu."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "proteção de dados federal agência",
+    "cargo_livre": true
+  },
+  {
+    "id": "pc-to-delegado-2026",
+    "nome": "Polícia Civil do TO, delegado",
+    "banca": "Cebraspe",
+    "data": "2027-04-18",
+    "fontes": [
+      {
+        "titulo": "Edital 1, Anexo I",
+        "url": "https://www.cebraspe.org.br/concursos/PC_TO_26_DELEGADO",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 1, Anexo I",
+          "url": "https://www.cebraspe.org.br/concursos/PC_TO_26_DELEGADO",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "pcto tocantins segurança"
+  },
+  {
+    "id": "pc-to-perito-2026",
+    "nome": "Polícia Civil do TO, perito",
+    "banca": "Cebraspe",
+    "data": "2027-04-18",
+    "fontes": [
+      {
+        "titulo": "Edital 1, Anexo I",
+        "url": "https://www.cebraspe.org.br/concursos/PC_TO_26_PERITO",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 1, Anexo I",
+          "url": "https://www.cebraspe.org.br/concursos/PC_TO_26_PERITO",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "pcto tocantins segurança",
+    "cargo_livre": true
+  },
+  {
+    "id": "pge-ba-procurador-2026",
+    "nome": "PGE da Bahia, procurador",
+    "banca": "FCC",
+    "data": "2027-04-24",
+    "fontes": [
+      {
+        "titulo": "Edital SAEB 05/2026, item 13.1",
+        "url": "https://www.concursosfcc.com.br/concursos/govba326/index.html",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital SAEB 05/2026, item 13.1",
+          "url": "https://www.concursosfcc.com.br/concursos/govba326/index.html",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "procuradoria geral do estado ba salvador"
+  },
+  {
+    "id": "pge-ba-2026",
+    "nome": "PGE da Bahia, analista e assistente",
+    "banca": "FCC",
+    "data": "2027-04-25",
+    "fontes": [
+      {
+        "titulo": "Edital SAEB 06/2026, item 11.1",
+        "url": "https://www.concursosfcc.com.br/concursos/govba326/index.html",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital SAEB 06/2026, item 11.1",
+          "url": "https://www.concursosfcc.com.br/concursos/govba326/index.html",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "As gerais já estão aqui, tiradas do edital. As específicas mudam por cargo: põe as do seu."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "procuradoria geral do estado ba salvador",
+    "cargo_livre": true
+  },
+  {
+    "id": "pc-to-oficial-2026",
+    "nome": "Polícia Civil do TO, oficial",
+    "banca": "Cebraspe",
+    "data": "2027-04-25",
+    "fontes": [
+      {
+        "titulo": "Edital 1, Anexo I",
+        "url": "https://www.cebraspe.org.br/concursos/PC_TO_26_OFICIAL",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 1, Anexo I",
+          "url": "https://www.cebraspe.org.br/concursos/PC_TO_26_OFICIAL",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "pcto tocantins segurança",
+    "cargo_livre": true
+  },
+  {
+    "id": "seduc-sp-2027",
+    "nome": "Seduc-SP, professor",
+    "banca": "FGV",
+    "data": "2027-04-25",
+    "fontes": [
+      {
+        "titulo": "Edital retificado em 25/11/2026",
+        "url": "https://conhecimento.fgv.br/concursos/concursoseducsp27",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital retificado em 25/11/2026",
+          "url": "https://conhecimento.fgv.br/concursos/concursoseducsp27",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "secretaria da educação são paulo escola",
+    "cargo_livre": true
+  },
+  {
+    "id": "ses-df-2026",
+    "nome": "Saúde do DF, especialista",
+    "banca": "Cebraspe",
+    "data": "2027-05-02",
+    "fontes": [
+      {
+        "titulo": "Edital 1, Anexo I",
+        "url": "https://www.cebraspe.org.br/concursos/SES_DF_26_ESPECIALISTA",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 1, Anexo I",
+          "url": "https://www.cebraspe.org.br/concursos/SES_DF_26_ESPECIALISTA",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "As gerais já estão aqui, tiradas do edital. As específicas mudam por cargo: põe as do seu."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "secretaria de saúde distrito federal brasília enfermagem",
+    "cargo_livre": true
+  },
+  {
+    "id": "trt23-2026",
+    "nome": "TRT-23, Mato Grosso",
+    "banca": "FCC",
+    "data": "2027-05-16",
+    "fontes": [
+      {
+        "titulo": "Edital 01/2026, item 10.1",
+        "url": "https://www.concursosfcc.com.br/concursos/trt23126/index.html",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital 01/2026, item 10.1",
+          "url": "https://www.concursosfcc.com.br/concursos/trt23126/index.html",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "tribunal regional do trabalho mt cuiabá",
+    "cargo_livre": true
+  },
+  {
+    "id": "parintins-2026",
+    "nome": "Prefeitura de Parintins",
+    "banca": "FGV",
+    "data": "2027-05-16",
+    "fontes": [
+      {
+        "titulo": "Edital retificado em 22/12/2026, item 9.1",
+        "url": "https://conhecimento.fgv.br/concursos/prefparintins",
+        "tipo": "edital",
+        "conferido_em": "2026-12-29"
+      }
+    ],
+    "quadros": {
+      "unico": {
+        "fonte": {
+          "titulo": "Edital retificado em 22/12/2026, item 9.1",
+          "url": "https://conhecimento.fgv.br/concursos/prefparintins",
+          "tipo": "edital",
+          "conferido_em": "2026-12-29"
+        },
+        "regras": [
+          {
+            "titulo": "Data",
+            "texto": "É a data prevista no edital. Confere de novo na página da banca antes da prova."
+          },
+          {
+            "titulo": "Matérias",
+            "texto": "Mudam por cargo. Olha no edital e põe aqui as suas."
+          }
+        ],
+        "objetiva": [],
+        "calendario": []
+      }
+    },
+    "cargos": [
+      {
+        "nome": "",
+        "turno": "",
+        "quadro": "unico"
+      }
+    ],
+    "busca": "amazonas am município",
+    "cargo_livre": true
+  }
+]

@@ -1,0 +1,757 @@
+[
+  {
+    "prova": "cetesb-2026",
+    "materia": "Língua Portuguesa",
+    "base": "Provas da FCC, em levantamento da Direção Concursos de abril de 2022. A página não diz quais provas nem quantas questões.",
+    "fonte": {
+      "titulo": "Direção Concursos",
+      "url": "https://www.direcaoconcursos.com.br/artigos/concurso-tj-ce-portugues-fcc",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-27"
+    },
+    "assuntos": [
+      {
+        "nome": "Interpretação de textos",
+        "parte": 29.36,
+        "topicos": [
+          "Interpretação de textos"
+        ]
+      },
+      {
+        "nome": "Classes de palavras",
+        "parte": 10.1,
+        "topicos": [
+          "Morfossintaxe"
+        ]
+      },
+      {
+        "nome": "Clareza e correção",
+        "parte": 8.39,
+        "topicos": [
+          "Conectivos e reescrita de frases"
+        ]
+      }
+    ],
+    "outro": {
+      "texto": "A Estratégia Concursos olhou de 2016 a 2020 e destaca outros: concordância, correção gramatical, pontuação e vozes do verbo.",
+      "fonte": {
+        "titulo": "Estratégia Concursos",
+        "url": "https://www.estrategiaconcursos.com.br/blog/o-que-mais-cai-nas-questoes-de-portugues-para-concursos/",
+        "tipo": "levantamento",
+        "conferido_em": "2026-12-27"
+      }
+    }
+  },
+  {
+    "prova": "cetesb-2026",
+    "materia": "Raciocínio Lógico",
+    "base": "O Gran Cursos olhou 68 questões da FCC, de provas de tribunais de 2013 a 2016.",
+    "fonte": {
+      "titulo": "Gran Cursos Online",
+      "url": "https://blog.grancursosonline.com.br/?p=64688",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-27"
+    },
+    "assuntos": [
+      {
+        "nome": "Problemas matemáticos",
+        "parte": 55.88,
+        "topicos": [
+          "Raciocínio matemático"
+        ]
+      },
+      {
+        "nome": "Relações entre pessoas, lugares e objetos",
+        "parte": 20.59,
+        "topicos": [
+          "Relações entre pessoas, lugares e objetos"
+        ]
+      },
+      {
+        "nome": "Sequências",
+        "parte": 10.29,
+        "topicos": [
+          "Raciocínio sequencial"
+        ]
+      },
+      {
+        "nome": "Argumentação",
+        "parte": 8.82,
+        "topicos": [
+          "Dedução a partir de hipóteses"
+        ]
+      },
+      {
+        "nome": "Estruturas lógicas",
+        "parte": 2.94,
+        "topicos": [
+          "Estruturas lógicas"
+        ]
+      }
+    ],
+    "outro": {
+      "texto": "O Você Concursado contou 212 questões da FCC e põe lógica proposicional em primeiro, com 25%.",
+      "fonte": {
+        "titulo": "Você Concursado",
+        "url": "https://voceconcursado.com.br/blog/os-assuntos-mais-cobrados-pela-fcc-em-raciocinio-logico/",
+        "tipo": "levantamento",
+        "conferido_em": "2026-12-27"
+      }
+    }
+  },
+  {
+    "prova": "cetesb-2026",
+    "materia": "Matemática e Raciocínio Lógico",
+    "base": "O Você Concursado contou 212 questões da FCC. O texto é de 2018 e fala em \"dois últimos anos\".",
+    "fonte": {
+      "titulo": "Você Concursado",
+      "url": "https://voceconcursado.com.br/blog/os-assuntos-mais-cobrados-pela-fcc-em-raciocinio-logico/",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-27"
+    },
+    "assuntos": [
+      {
+        "nome": "Lógica proposicional",
+        "parte": 25,
+        "topicos": [
+          "Estruturas lógicas e argumentação"
+        ]
+      },
+      {
+        "nome": "Proporção",
+        "parte": 23,
+        "topicos": [
+          "Razão, proporção e regra de três"
+        ]
+      },
+      {
+        "nome": "Frações, MMC e MDC",
+        "parte": 18,
+        "topicos": [
+          "Frações e decimais",
+          "MMC e MDC"
+        ]
+      },
+      {
+        "nome": "Porcentagem e juros",
+        "parte": 11,
+        "topicos": [
+          "Porcentagem e juros"
+        ]
+      }
+    ],
+    "outro": {
+      "texto": "O Gran Cursos olhou 68 questões, de 2013 a 2016, e põe problemas matemáticos em primeiro, com 55,88%.",
+      "fonte": {
+        "titulo": "Gran Cursos Online",
+        "url": "https://blog.grancursosonline.com.br/?p=64688",
+        "tipo": "levantamento",
+        "conferido_em": "2026-12-27"
+      }
+    }
+  },
+  {
+    "prova": "sp-aguas-2026",
+    "materia": "Direito Administrativo",
+    "base": "Provas da FGV, em levantamento da Estratégia Concursos de junho de 2025. A página não diz quais provas nem quantas questões.",
+    "fonte": {
+      "titulo": "Estratégia Concursos",
+      "url": "https://www.estrategiaconcursos.com.br/blog/fgv/",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-27"
+    },
+    "assuntos": [
+      {
+        "nome": "Licitação",
+        "parte": 15.53,
+        "topicos": [
+          "Licitações (Lei 14.133/2021)"
+        ]
+      },
+      {
+        "nome": "Organização administrativa",
+        "parte": 8.69,
+        "topicos": [
+          "Organização administrativa"
+        ]
+      },
+      {
+        "nome": "Agentes públicos",
+        "parte": 8.57,
+        "topicos": [
+          "Agentes públicos e PAD"
+        ]
+      },
+      {
+        "nome": "Contratos e convênios",
+        "parte": 7.53,
+        "topicos": [
+          "Contratos e sanções",
+          "Fiscalização de contratos",
+          "Convênios e parcerias"
+        ]
+      },
+      {
+        "nome": "Atos administrativos",
+        "parte": 6.26,
+        "topicos": [
+          "Atos administrativos"
+        ]
+      },
+      {
+        "nome": "Improbidade administrativa",
+        "parte": 6.26,
+        "topicos": [
+          "Improbidade administrativa"
+        ]
+      },
+      {
+        "nome": "Princípios da Administração Pública",
+        "parte": 5.1,
+        "topicos": [
+          "Princípios da Administração Pública"
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "enem",
+    "materia": "Matemática",
+    "base": "O Bernoulli Educação olhou as provas de 2014 a 2025. A página não diz quantas questões.",
+    "fonte": {
+      "titulo": "InfoEscola",
+      "url": "https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-27"
+    },
+    "assuntos": [
+      {
+        "nome": "Financeira e estatística",
+        "parte": 23.15,
+        "topicos": [
+          "Porcentagem e matemática financeira",
+          "Estatística, gráficos e tabelas"
+        ]
+      },
+      {
+        "nome": "Equações, inequações e polinômios",
+        "parte": 17.04,
+        "topicos": [
+          "Funções"
+        ]
+      },
+      {
+        "nome": "Probabilidade, combinatória e sequências",
+        "parte": 11.3,
+        "topicos": [
+          "Probabilidade e combinatória"
+        ]
+      }
+    ],
+    "outro": {
+      "texto": "O SAS Educação olhou de 2009 a 2025 e põe proporcionalidade em primeiro.",
+      "fonte": {
+        "titulo": "InfoEscola",
+        "url": "https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/",
+        "tipo": "levantamento",
+        "conferido_em": "2026-12-27"
+      }
+    }
+  },
+  {
+    "prova": "enem",
+    "materia": "Linguagens",
+    "nome": "Português e literatura",
+    "base": "O Bernoulli Educação olhou as provas de 2014 a 2025. A página não diz quantas questões.",
+    "fonte": {
+      "titulo": "InfoEscola",
+      "url": "https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-27"
+    },
+    "assuntos": [
+      {
+        "nome": "Interpretação, semântica e intertextualidade",
+        "parte": 39.09,
+        "topicos": [
+          "Interpretação de textos"
+        ]
+      },
+      {
+        "nome": "Movimentos culturais e literários",
+        "parte": 20.37,
+        "topicos": [
+          "Literatura"
+        ]
+      },
+      {
+        "nome": "Tipos e gêneros textuais",
+        "parte": 13.72,
+        "topicos": [
+          "Gêneros textuais"
+        ]
+      },
+      {
+        "nome": "Variação linguística",
+        "parte": 8.52,
+        "topicos": [
+          "Variação linguística"
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "enem",
+    "materia": "Biologia",
+    "base": "O Bernoulli Educação olhou as provas de 2014 a 2025. A página não diz quantas questões.",
+    "fonte": {
+      "titulo": "InfoEscola",
+      "url": "https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-27"
+    },
+    "assuntos": [
+      {
+        "nome": "Ecologia",
+        "parte": 24.73,
+        "topicos": [
+          "Ecologia"
+        ]
+      },
+      {
+        "nome": "Genética",
+        "parte": 14.52,
+        "topicos": [
+          "Genética e biotecnologia"
+        ]
+      },
+      {
+        "nome": "Citologia",
+        "parte": 13.98,
+        "topicos": [
+          "Citologia"
+        ]
+      },
+      {
+        "nome": "Anatomia e fisiologia",
+        "parte": 9.14,
+        "topicos": [
+          "Fisiologia humana"
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "enem",
+    "materia": "Química",
+    "base": "O Bernoulli Educação olhou as provas de 2014 a 2025. A página não diz quantas questões.",
+    "fonte": {
+      "titulo": "InfoEscola",
+      "url": "https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-27"
+    },
+    "assuntos": [
+      {
+        "nome": "Orgânica, polímeros e biomoléculas",
+        "parte": 24.86,
+        "topicos": [
+          "Química orgânica"
+        ]
+      },
+      {
+        "nome": "Reações inorgânicas e estequiometria",
+        "parte": 16.02,
+        "topicos": [
+          "Estequiometria"
+        ]
+      },
+      {
+        "nome": "Propriedades dos materiais",
+        "parte": 15.47,
+        "topicos": [
+          "Separação de misturas"
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "enem",
+    "materia": "Física",
+    "base": "O Bernoulli Educação olhou as provas de 2014 a 2025. A página não diz quantas questões.",
+    "fonte": {
+      "titulo": "InfoEscola",
+      "url": "https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-27"
+    },
+    "assuntos": [
+      {
+        "nome": "Eletricidade",
+        "parte": 19.65,
+        "topicos": [
+          "Eletricidade e circuitos"
+        ]
+      },
+      {
+        "nome": "Leis de Newton e conservação",
+        "parte": 17.92,
+        "topicos": [
+          "Mecânica"
+        ]
+      },
+      {
+        "nome": "Termofísica",
+        "parte": 16.76,
+        "topicos": [
+          "Termologia"
+        ]
+      },
+      {
+        "nome": "Ondulatória",
+        "parte": 15.03,
+        "topicos": [
+          "Ondas e acústica"
+        ]
+      }
+    ],
+    "outro": {
+      "texto": "O SAS Educação olhou de 2009 a 2025 e põe calorimetria em primeiro.",
+      "fonte": {
+        "titulo": "InfoEscola",
+        "url": "https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/",
+        "tipo": "levantamento",
+        "conferido_em": "2026-12-27"
+      }
+    }
+  },
+  {
+    "prova": "enem",
+    "materia": "História",
+    "base": "O Bernoulli Educação olhou as provas de 2014 a 2025. A página não diz quantas questões.",
+    "fonte": {
+      "titulo": "InfoEscola",
+      "url": "https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-27"
+    },
+    "assuntos": [
+      {
+        "nome": "História Moderna",
+        "parte": 15.09,
+        "topicos": [
+          "História Moderna e Contemporânea"
+        ]
+      },
+      {
+        "nome": "Era Vargas e período democrático",
+        "parte": 13.21,
+        "topicos": [
+          "Era Vargas"
+        ]
+      },
+      {
+        "nome": "Brasil Império",
+        "parte": 12.58,
+        "topicos": []
+      },
+      {
+        "nome": "Brasil Colônia",
+        "parte": 12.58,
+        "topicos": [
+          "Brasil Colônia e escravidão"
+        ]
+      },
+      {
+        "nome": "Primeira República",
+        "parte": 10.06,
+        "topicos": [
+          "Brasil República"
+        ]
+      }
+    ],
+    "outro": {
+      "texto": "O SAS Educação olhou de 2009 a 2025 e põe Brasil Colônia em primeiro.",
+      "fonte": {
+        "titulo": "InfoEscola",
+        "url": "https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/",
+        "tipo": "levantamento",
+        "conferido_em": "2026-12-27"
+      }
+    }
+  },
+  {
+    "prova": "enem",
+    "materia": "Geografia",
+    "base": "O Bernoulli Educação olhou as provas de 2014 a 2025. A página não diz quantas questões.",
+    "fonte": {
+      "titulo": "InfoEscola",
+      "url": "https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-27"
+    },
+    "assuntos": [
+      {
+        "nome": "Globalização, comércio e transportes",
+        "parte": 17.3,
+        "topicos": [
+          "Globalização"
+        ]
+      },
+      {
+        "nome": "Espaço rural",
+        "parte": 12.43,
+        "topicos": [
+          "Agricultura"
+        ]
+      },
+      {
+        "nome": "Estrutura da Terra",
+        "parte": 11.89,
+        "topicos": []
+      },
+      {
+        "nome": "Espaço urbano-industrial",
+        "parte": 10.81,
+        "topicos": [
+          "Urbanização"
+        ]
+      }
+    ],
+    "outro": {
+      "texto": "O SAS Educação olhou de 2009 a 2025 e põe urbanização em primeiro.",
+      "fonte": {
+        "titulo": "InfoEscola",
+        "url": "https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/",
+        "tipo": "levantamento",
+        "conferido_em": "2026-12-27"
+      }
+    }
+  },
+  {
+    "prova": "enem",
+    "materia": "Filosofia e Sociologia",
+    "nome": "Filosofia",
+    "base": "O Bernoulli Educação olhou as provas de 2014 a 2025. A página não diz quantas questões.",
+    "fonte": {
+      "titulo": "InfoEscola",
+      "url": "https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-27"
+    },
+    "assuntos": [
+      {
+        "nome": "Ética e política contemporânea",
+        "parte": 21.21,
+        "topicos": [
+          "Ética e moral"
+        ]
+      },
+      {
+        "nome": "Ética e política moderna",
+        "parte": 19.7,
+        "topicos": [
+          "Filosofia política",
+          "Filosofia moderna"
+        ]
+      }
+    ],
+    "outro": {
+      "texto": "O SAS Educação olhou de 2009 a 2025 e põe filosofia política em primeiro.",
+      "fonte": {
+        "titulo": "InfoEscola",
+        "url": "https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/",
+        "tipo": "levantamento",
+        "conferido_em": "2026-12-27"
+      }
+    }
+  },
+  {
+    "prova": "enem",
+    "materia": "Filosofia e Sociologia",
+    "nome": "Sociologia",
+    "base": "O Bernoulli Educação olhou as provas de 2014 a 2025. A página não diz quantas questões.",
+    "fonte": {
+      "titulo": "InfoEscola",
+      "url": "https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-27"
+    },
+    "assuntos": [
+      {
+        "nome": "Cultura e patrimônio",
+        "parte": 26.5,
+        "topicos": [
+          "Cultura e identidade"
+        ]
+      },
+      {
+        "nome": "Estado, democracia e sociedade civil",
+        "parte": 21.37,
+        "topicos": [
+          "Poder, Estado e política"
+        ]
+      }
+    ],
+    "outro": {
+      "texto": "O SAS Educação olhou de 2009 a 2025 e põe cidadania e movimentos sociais em primeiro.",
+      "fonte": {
+        "titulo": "InfoEscola",
+        "url": "https://www.infoescola.com/educacao/assuntos-que-mais-caem-no-enem-em-cada-area/",
+        "tipo": "levantamento",
+        "conferido_em": "2026-12-27"
+      }
+    }
+  },
+  {
+    "prova": "cetesb-2026",
+    "materia": "Informática",
+    "base": "O EstudePlan reuniu 230 questões de Informática da FCC em 52 cadernos de 2005 a 2025. Os temas incluem versões anteriores do Windows e do Office.",
+    "fonte": {
+      "titulo": "EstudePlan, FCC",
+      "url": "https://estudeplan.com.br/questoes/fcc/informatica.html",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-28"
+    },
+    "assuntos": [
+      {
+        "nome": "Excel",
+        "parte": 11.7,
+        "topicos": [
+          "Pacote Office 2024"
+        ]
+      },
+      {
+        "nome": "Windows",
+        "parte": 11.3,
+        "topicos": [
+          "Windows 11"
+        ]
+      },
+      {
+        "nome": "Segurança da informação",
+        "parte": 10,
+        "topicos": [
+          "Segurança da informação"
+        ]
+      },
+      {
+        "nome": "Word",
+        "parte": 8.7,
+        "topicos": [
+          "Pacote Office 2024"
+        ]
+      },
+      {
+        "nome": "Hardware",
+        "parte": 5.2,
+        "topicos": [
+          "Hardware e software"
+        ]
+      },
+      {
+        "nome": "Navegadores",
+        "parte": 5.2,
+        "topicos": [
+          "Navegadores e e-mail"
+        ]
+      },
+      {
+        "nome": "E-mail",
+        "parte": 2.6,
+        "topicos": [
+          "Navegadores e e-mail"
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "sp-aguas-2026",
+    "materia": "Informática",
+    "base": "Em 33 cadernos da FGV de 2018 a 2024, o EstudePlan analisou 265 questões de Informática. Aqui aparecem só os temas ligados aos tópicos do cargo.",
+    "fonte": {
+      "titulo": "EstudePlan, FGV",
+      "url": "https://estudeplan.com.br/questoes/fgv/informatica.html",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-28"
+    },
+    "assuntos": [
+      {
+        "nome": "Segurança da informação",
+        "parte": 8.7,
+        "topicos": [
+          "Segurança da informação"
+        ]
+      },
+      {
+        "nome": "Desenvolvimento web",
+        "parte": 7.2,
+        "topicos": [
+          "APIs, JSON e XML"
+        ]
+      },
+      {
+        "nome": "Programação e lógica",
+        "parte": 6,
+        "topicos": [
+          "Python com Pandas"
+        ]
+      },
+      {
+        "nome": "Bancos de dados",
+        "parte": 3.4,
+        "topicos": [
+          "Modelagem e bancos relacionais"
+        ]
+      },
+      {
+        "nome": "Inteligência artificial",
+        "parte": 3,
+        "topicos": [
+          "Aprendizado de máquina"
+        ]
+      }
+    ]
+  },
+  {
+    "prova": "fuvest",
+    "materia": "Português",
+    "base": "O SAS Educação contou 634 questões de português da FUVEST, de 2007 a 2024. A porcentagem é conta nossa em cima desses números.",
+    "fonte": {
+      "titulo": "SAS Educação, na CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/educacao/fuvest-veja-ranking-dos-temas-mais-cobrados-entre-2007-e-2024/",
+      "tipo": "levantamento",
+      "conferido_em": "2026-12-29"
+    },
+    "assuntos": [
+      {
+        "nome": "Competência leitora",
+        "parte": 30.1,
+        "topicos": [
+          "Interpretação de textos"
+        ]
+      },
+      {
+        "nome": "Apreensão de sentido",
+        "parte": 12.8,
+        "topicos": [
+          "Efeitos de sentido e vocabulário"
+        ]
+      },
+      {
+        "nome": "Gêneros textuais",
+        "parte": 9.3,
+        "topicos": [
+          "Gêneros textuais"
+        ]
+      },
+      {
+        "nome": "Definição e reconhecimento",
+        "parte": 9.0,
+        "topicos": [
+          "Interpretação de textos"
+        ]
+      }
+    ]
+  }
+]

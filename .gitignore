@@ -31,7 +31,12 @@ yarn-error.*
 *.pem
 
 # local env files
-.env*.local
+.env*
+!.env.example
+supabase/.env*
+supabase/functions/.env*
+supabase/.temp/
+supabase/.branches/
 
 # typescript
 *.tsbuildinfo
@@ -41,3 +46,12 @@ example
 # generated native folders
 /ios
 /android
+
+# material de outras pessoas, só pra consulta
+/referencias/
+
+# Capturas locais. As imagens de apresentação em site/telas são versionadas.
+/telas/
+
+# ligação com a Vercel
+.vercel
